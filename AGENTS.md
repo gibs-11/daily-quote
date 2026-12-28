@@ -104,7 +104,7 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 ## Current state
 
-- As of 2026-12-28: plan Tasks 1 to 3 (setup, dates and formatting, quote parsing and seed data) are done. `npm run check` passes with 39 tests. No app screens yet.
+- As of 2026-12-28: plan Tasks 1 to 4 (setup, dates and formatting, quote parsing and seed data, selection rules) are done. `npm run check` passes with 50 tests. No app screens yet.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
 Open issues (remove each once fixed):

@@ -1,0 +1,49 @@
+# Daily Quote
+
+A small offline Progressive Web App for iPhone that shows one quote a day. You can mark it as
+read and keep the ones that resonate. All activity stays on the device.
+
+> **Status:** MVP under construction.
+
+## Requirements
+
+- Node 24 LTS (see `.nvmrc`) and npm
+
+## Getting started
+
+```sh
+npm ci
+npm run dev
+```
+
+## Scripts
+
+| Command              | What it does                                       |
+| -------------------- | -------------------------------------------------- |
+| `npm run dev`        | Start the development server                       |
+| `npm test`           | Run the tests once, in the `Pacific/Auckland` zone |
+| `npm run test:watch` | Run the tests on every change                      |
+| `npm run lint`       | Lint, including the layer boundaries               |
+| `npm run typecheck`  | Type-check without emitting files                  |
+| `npm run build`      | Type-check and build into `dist/`                  |
+| `npm run preview`    | Serve the built app                                |
+| `npm run format`     | Format with Prettier                               |
+| `npm run check`      | Lint, typecheck, test and build                    |
+
+## Architecture
+
+| Folder                | Contains                                  | May depend on           |
+| --------------------- | ----------------------------------------- | ----------------------- |
+| `src/domain/`         | Pure TypeScript rules and types           | Nothing                 |
+| `src/application/`    | Use cases and ports                       | `domain`                |
+| `src/infrastructure/` | Storage, quote file, clock and randomness | `application`, `domain` |
+| `src/ui/`             | React screens and components              | `application`, `domain` |
+| `src/main.tsx`        | Composition root that connects it all     | Everything              |
+
+ESLint enforces these boundaries.
+
+## Documents
+
+- [Design spec](docs/specs/2026-12-28-daily-quote-design.md)
+- [Visual mockup](docs/specs/2026-12-28-daily-quote-mockup.html)
+- [Implementation plan](docs/plans/2026-12-28-daily-quote.md)

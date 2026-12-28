@@ -17,11 +17,11 @@
 - **Testing:** Vitest 5, React Testing Library and fake-indexeddb.
 - **Linting and formatting:** ESLint 10 with typescript-eslint, and Prettier.
 
-**Spec:** `docs/superpowers/specs/2026-12-28-daily-quote-design.md` (approved). The visual reference is `docs/superpowers/specs/2026-12-28-daily-quote-mockup.html`.
+**Spec:** `docs/specs/2026-12-28-daily-quote-design.md` (approved). The visual reference is `docs/specs/2026-12-28-daily-quote-mockup.html`.
 
 ## Global Constraints
 
-- **Project root:** The root of the Git repository that Guilherme created. It contains `docs/superpowers/`. All paths in this plan are relative to that root.
+- **Project root:** The root of the Git repository that Guilherme created. It contains `docs/`. All paths in this plan are relative to that root.
 - **Git:**
   - Guilherme creates the repository before Task 1. If `git rev-parse --show-toplevel` fails, stop and ask him to create it.
   - Every task ends with a **Review checkpoint**. Stop, present the changed files, test output and any decisions to Guilherme, and wait for his approval.

@@ -19,6 +19,25 @@
 
 **Spec:** `docs/specs/2026-12-28-daily-quote-design.md` (approved). The visual reference is `docs/specs/2026-12-28-daily-quote-mockup.html`.
 
+## Approved changes
+
+Guilherme approved these on 2026-12-28. Where they differ from the text below, they take precedence.
+
+- **Tooling (Task 1):**
+  - The Prettier settings live in the `prettier` key of `package.json`. There is no `.prettierrc.json`.
+  - `@types/node@^24` and `@testing-library/dom` are also development dependencies.
+  - `.prettierignore` excludes `docs/specs` and `docs/plans`. `.gitignore` also lists `.DS_Store`.
+  - `src/domain` may import only from inside `domain`, with no dynamic imports and no browser globals.
+  - The project has a short `README.md`. Task 11 adds a link to `docs/publishing.md`.
+- **Stale pick (Tasks 5 and 7):** `DailyPickRepository.replace(pick)` becomes `replaceStale(pick: DailyPick, staleQuoteId: QuoteId): Promise<DailyPick>`.
+  - It atomically saves `pick` only if the stored pick for that date still refers to `staleQuoteId`. It returns the pick that is stored afterwards, and `getTodayQuote` uses that one.
+  - Concurrent `getTodayQuote` calls with a stale pick must return the same quote. Test this in Task 5 and in the repository contract.
+- **Tap after midnight (Tasks 5, 6 and 8):** `acknowledgeToday` also receives the date shown on screen: `acknowledgeToday(deps, shownDate: LocalDate)`, and `AppServices.acknowledgeToday(shownDate: LocalDate)`. If the local date is no longer `shownDate`, it stores no acknowledgement and returns the new day's view.
+- **Icons (Task 10):**
+  - Do not use the plain `minimal-2023` preset, which pads the Apple and maskable icons with white. Use a config file with a `#14181D` background and no padding, kept outside the repository root.
+  - Also add `workbox-window` and `workbox-build` as development dependencies.
+- **Publishing (Task 11):** The `origin` remote already exists, so write `docs/publishing.md` for the existing repository.
+
 ## Global Constraints
 
 - **Project root:** The root of the Git repository that Guilherme created. It contains `docs/`. All paths in this plan are relative to that root.

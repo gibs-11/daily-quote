@@ -37,6 +37,8 @@ Guilherme approved these on 2026-12-28. Where they differ from the text below, t
   - Do not use the plain `minimal-2023` preset, which pads the Apple and maskable icons with white. Use a config file with a `#14181D` background and no padding, kept outside the repository root.
   - Also add `workbox-window` and `workbox-build` as development dependencies.
 - **Publishing (Task 11):** The `origin` remote already exists, so write `docs/publishing.md` for the existing repository.
+- **Load failure (Task 8):** If today's quote cannot be loaded, Today shows only this, styled as a quote: `Great things in life are worth waiting for. Today’s quote is clearly one of them.`
+- **Browser (Tasks 8 to 10):** Use Safari instead of Chrome for the visual and offline checks, including the offline check in "done".
 
 ## Global Constraints
 

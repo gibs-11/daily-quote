@@ -1,0 +1,18 @@
+:root {
+  --bg: #14181d;
+  --surface: #1b2128;
+  --text: #e7e3da;
+  --muted: #8a929b;
+  --faint: #6e767f;
+  --line: #4a525b;
+  --accent: #9db4a0;
+  --quote-mark: #6f8a75;
+  --danger: #a8665a;
+  --icon: #c9c3b6;
+
+  --serif: ui-serif, 'New York', Georgia, serif;
+  --sans: system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  color-scheme: dark;
+}

@@ -188,3 +188,171 @@ blockquote {
   background: var(--accent);
   color: var(--bg);
 }
+
+/* Favorites */
+
+h1,
+h2,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 2px 20px 12px;
+  color: var(--icon);
+}
+
+.back {
+  display: flex;
+  justify-self: start;
+  align-items: center;
+  gap: 1px;
+  min-height: 44px;
+  font-size: 16px;
+}
+
+.nav h1 {
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.count {
+  justify-self: end;
+  color: var(--muted);
+  font: 500 13px var(--mono);
+}
+
+.favorites {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: 20px;
+}
+
+.swipe {
+  position: relative;
+  overflow: hidden;
+  margin: 0 20px 12px;
+  border-radius: 18px;
+}
+
+.swipe.is-open {
+  background: var(--danger);
+}
+
+.swipe-remove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 96px;
+  color: #f5ede8;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* `pan-y` leaves vertical scrolling to the browser and hands sideways drags to the app. */
+.swipe-content {
+  position: relative;
+  touch-action: pan-y;
+  transition: transform 0.2s ease;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.swipe.is-open .swipe-content {
+  transform: translateX(-96px);
+}
+
+.card {
+  display: block;
+  padding: 18px 20px 16px;
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.swipe.is-open .card {
+  border-radius: 18px 0 0 18px;
+}
+
+.card p {
+  font: 400 18px/1.42 var(--serif);
+}
+
+.card small {
+  display: block;
+  margin-top: 10px;
+  color: var(--muted);
+  font: 500 12px var(--mono);
+  letter-spacing: 0.04em;
+}
+
+.hint {
+  padding: 4px 28px;
+  color: var(--faint);
+  font-size: 13px;
+}
+
+.empty {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 0 56px 140px;
+  color: var(--line);
+  text-align: center;
+}
+
+.empty .icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 6px;
+}
+
+.empty h2 {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.empty p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+/* Favorite details */
+
+.screen-detail .quote-area {
+  padding-bottom: 120px;
+}
+
+.saved {
+  margin-top: 16px;
+  color: var(--faint);
+  font: 500 12px var(--mono);
+  letter-spacing: 0.06em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swipe-content {
+    transition: none;
+  }
+}

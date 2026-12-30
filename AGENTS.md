@@ -104,7 +104,7 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 ## Current state
 
-- As of 2026-12-29: plan Tasks 1 to 8 (setup, domain, application, storage and Today screen) are done. `npm run check` passes with 113 tests. Favorites screens are still placeholders.
+- As of 2026-12-30: plan Tasks 1 to 9 (domain, application, storage and all screens) are done. `npm run check` passes with 129 tests.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
 Open issues (remove each once fixed):

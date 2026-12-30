@@ -1,5 +1,7 @@
 import { HashRouter, Route, Routes } from 'react-router';
 
+import { FavoriteDetailScreen } from './screens/FavoriteDetailScreen';
+import { FavoritesScreen } from './screens/FavoritesScreen';
 import { TodayScreen } from './screens/TodayScreen';
 
 export function App() {
@@ -7,9 +9,8 @@ export function App() {
     <HashRouter>
       <Routes>
         <Route path="/" element={<TodayScreen />} />
-        {/* Placeholders until the Favorites screens exist. */}
-        <Route path="/favorites" element={<main className="screen">Favorites</main>} />
-        <Route path="/favorites/:quoteId" element={<main className="screen">Favorite</main>} />
+        <Route path="/favorites" element={<FavoritesScreen />} />
+        <Route path="/favorites/:quoteId" element={<FavoriteDetailScreen />} />
       </Routes>
     </HashRouter>
   );

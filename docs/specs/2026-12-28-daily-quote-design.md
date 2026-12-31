@@ -271,7 +271,7 @@ Fonts are **system fonts only**, with no web-font downloads:
   - `display`: `standalone`
   - `background_color` and `theme_color`: `#14181D`
   - Icons: 192, 512 and a 180 px `apple-touch-icon`. The app icon uses the Cascade mark on `#14181D`. (Changed 2026-12-31: the app icon now uses the opening quotation mark. See `2026-12-31-app-icon-design.md`.)
-- **iOS meta:** `viewport-fit=cover`, `apple-mobile-web-app-capable` and `apple-mobile-web-app-status-bar-style: black-translucent`. Respect `env(safe-area-inset-*)`.
+- **iOS meta:** `viewport-fit=cover`, `apple-mobile-web-app-capable` and `apple-mobile-web-app-status-bar-style: black-translucent`. Respect `env(safe-area-inset-*)`. (Changed 2026-12-31: no `black-translucent`. On iOS 26 and later it makes the system blur the top of an installed app over the header. The app starts below the status bar, and every screen is a fixed, opaque frame, so iOS paints the status bar in `#14181D`. The page doesn't stretch when dragged: `overscroll-behavior: none`.)
 - **Offline:** Precache the full app shell. `quotes.json` is **imported into the bundle**, so it is precached automatically. The app makes **no runtime network requests**.
 - **Updates:** The service worker updates automatically, and the new version takes effect on the next launch. Because user data lives in IndexedDB, updates never touch it.
 - **Hosting:** GitHub Pages from a **public** GitHub repository, deployed by GitHub Actions on push to `main` after lint, tests and build pass. The Vite `base` path must be **configurable** to match the repository name.

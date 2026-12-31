@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+/* No rubber-band stretch: the page itself never moves. Long quotes still scroll inside the screen. */
+html {
+  overscroll-behavior: none;
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -30,13 +35,19 @@ button:disabled {
   cursor: default;
 }
 
-/* One screen fills the window. It is a centred column on wide displays. */
+/*
+ * One screen fills the window. It is a centred column on wide displays.
+ * In an installed iOS app, a fixed, opaque frame at the top edge makes iOS paint the status bar
+ * in our background colour instead of blurring the header (the scroll edge effect).
+ */
 .screen {
+  position: fixed;
+  inset: 0;
   display: flex;
   flex-direction: column;
   max-width: 430px;
-  height: 100dvh;
   margin: 0 auto;
+  background: var(--bg);
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
     env(safe-area-inset-left);
 }

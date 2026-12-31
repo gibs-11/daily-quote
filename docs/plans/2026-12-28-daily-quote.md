@@ -38,6 +38,7 @@ Guilherme approved these on 2026-12-28. Where they differ from the text below, t
   - Also add `workbox-window` and `workbox-build` as development dependencies.
 - **Publishing (Task 11):** The `origin` remote already exists, so write `docs/publishing.md` for the existing repository.
 - **Manual deploys (Task 11, 2026-12-31):** The workflow runs only on `workflow_dispatch`, not on every push to `main`, so documentation pushes don't deploy. The deploy job runs only for `main`.
+- **Status bar and stretch (after Task 12, 2026-12-31):** `index.html` has no `apple-mobile-web-app-status-bar-style` tag. `.screen` is `position: fixed; inset: 0` with the `--bg` background, and `html` has `overscroll-behavior: none`. `tests/ui/appShell.test.ts` guards this. Reason: on iOS 26 and later, `black-translucent` makes the system blur the top of the installed app over the header, and the page stretched when dragged.
 - **Load failure (Task 8):** If today's quote cannot be loaded, Today shows only this, styled as a quote: `Great things in life are worth waiting for. Today’s quote is clearly one of them.`
 - **Browser (Tasks 8 to 10):** Use Safari instead of Chrome for the visual and offline checks, including the offline check in "done".
 - **Updates (Task 10):** Call `registerSW({ immediate: true, onNeedReload: () => {} })`, so an update takes effect on the next launch (spec §9) instead of reloading the open page.

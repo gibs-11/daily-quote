@@ -24,4 +24,5 @@ Push your changes, then run the workflow again (step 3). The installed app picks
 
 - **Safari tab data is separate from Home Screen app data.** Favorites and read quotes saved in a Safari tab don't appear in the installed app, and the reverse.
 - **iOS keeps the Home Screen icon it saved at install time.** To see a new icon, delete the app from the Home Screen and add it again. Removing the app can also remove its data, so do this before you rely on the data.
+- **iOS also reads the status-bar setting only at install time.** After a change to the `apple-mobile-web-app-*` tags in `index.html`, delete the app and add it again to see the effect.
 - The deploy job runs only for `main`. Starting the workflow on another branch runs the checks and the build but doesn't publish.

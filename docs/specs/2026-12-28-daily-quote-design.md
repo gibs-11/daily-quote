@@ -270,7 +270,7 @@ Fonts are **system fonts only**, with no web-font downloads:
   - `short_name`: "Quote"
   - `display`: `standalone`
   - `background_color` and `theme_color`: `#14181D`
-  - Icons: 192, 512 and a 180 px `apple-touch-icon`. The app icon uses the Cascade mark on `#14181D`.
+  - Icons: 192, 512 and a 180 px `apple-touch-icon`. The app icon uses the Cascade mark on `#14181D`. (Changed 2026-12-31: the app icon now uses the opening quotation mark. See `2026-12-31-app-icon-design.md`.)
 - **iOS meta:** `viewport-fit=cover`, `apple-mobile-web-app-capable` and `apple-mobile-web-app-status-bar-style: black-translucent`. Respect `env(safe-area-inset-*)`.
 - **Offline:** Precache the full app shell. `quotes.json` is **imported into the bundle**, so it is precached automatically. The app makes **no runtime network requests**.
 - **Updates:** The service worker updates automatically, and the new version takes effect on the next launch. Because user data lives in IndexedDB, updates never touch it.
@@ -377,5 +377,5 @@ The icon contains three outlined five-point stars stepping diagonally from top-l
 - Swipe implementation, either custom pointer events or a small library, and the exact animation.
 - Exact Vite, ESLint and Prettier configuration and the choice of boundary-enforcement tool.
 - Timestamp representation, provided it is consistent.
-- Exact icon artwork for the PWA icons, based on Cascade.
+- Exact icon artwork for the PWA icons, based on Cascade. (Superseded 2026-12-31 by `2026-12-31-app-icon-design.md`.)
 - Wording of accessible labels.

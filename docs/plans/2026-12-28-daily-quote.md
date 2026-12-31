@@ -40,6 +40,7 @@ Guilherme approved these on 2026-12-28. Where they differ from the text below, t
 - **Load failure (Task 8):** If today's quote cannot be loaded, Today shows only this, styled as a quote: `Great things in life are worth waiting for. Today’s quote is clearly one of them.`
 - **Browser (Tasks 8 to 10):** Use Safari instead of Chrome for the visual and offline checks, including the offline check in "done".
 - **Updates (Task 10):** Call `registerSW({ immediate: true, onNeedReload: () => {} })`, so an update takes effect on the next launch (spec §9) instead of reloading the open page.
+- **App icon (2026-12-31, after Task 10):** `public/icon.svg` shows the opening quotation mark instead of the Cascade mark. See `docs/specs/2026-12-31-app-icon-design.md`.
 - **Build settings (Task 10):** `tsconfig.json` sets `skipLibCheck` and also includes `scripts`, where the icon config lives. The module preload polyfill is off, so the build has no `fetch` call of its own.
 
 ## Global Constraints

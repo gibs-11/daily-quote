@@ -1,13 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <rect width="512" height="512" fill="#14181D"/>
-  <!-- The Cascade mark, centred at 60% of the canvas. Stroke: 12.8px, 2.5% of the canvas. -->
-  <g transform="translate(256 256) scale(15.44) translate(-10.12 -9.856)" fill="#14181D"
-    stroke="#C9C3B6" stroke-width="1.256" stroke-linecap="round" stroke-linejoin="round">
-    <path transform="translate(-2.2 -2.2) scale(.66)" opacity=".3"
-      d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>
-    <path transform="translate(2.2 2.2) scale(.66)" opacity=".6"
-      d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>
-    <path transform="translate(6.6 6.6) scale(.66)"
-      d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>
+  <!-- An opening quotation mark, drawn as shapes so the icon does not depend on a font. -->
+  <g transform="translate(126 162) scale(2.4074)" fill="#6F8A75">
+    <path transform="translate(-24 -20)" d="M26 72C26 48 40 30 66 22L69 28C56 34 50 42 52 48A24 24 0 1 1 26 72Z"/>
+    <path transform="translate(32 -20)" d="M26 72C26 48 40 30 66 22L69 28C56 34 50 42 52 48A24 24 0 1 1 26 72Z"/>
   </g>
 </svg>

@@ -79,7 +79,7 @@ Keep sessions cheap.
 | Language | TypeScript `~6.0` (typescript-eslint does not support 7) |
 | UI       | React 19, Vite 8, React Router 8 with hash routing       |
 | Storage  | Dexie 4 (IndexedDB), on device only                      |
-| PWA      | `vite-plugin-pwa` (not installed yet)                    |
+| PWA      | `vite-plugin-pwa` (Workbox)                              |
 | Tests    | Vitest, React Testing Library, `fake-indexeddb`          |
 | Hosting  | GitHub Pages, deployed by GitHub Actions                 |
 | Target   | iPhone 16e, installed on the Home Screen                 |
@@ -104,7 +104,7 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 ## Current state
 
-- As of 2026-12-30: plan Tasks 1 to 9 (domain, application, storage and all screens) are done. `npm run check` passes with 129 tests.
+- As of 2026-12-31: plan Tasks 1 to 10 (app, offline support and icons) are done. `npm run check` passes with 129 tests. Next: Task 11 (deploy workflow and publishing guide), not started.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
 Open issues (remove each once fixed):

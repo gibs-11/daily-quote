@@ -30,6 +30,8 @@ npm run dev
 | `npm run format`     | Format with Prettier                               |
 | `npm run check`      | Lint, typecheck, test and build                    |
 
+`npm run generate-pwa-assets` remakes the app icons in `public/` after a change to `public/icon.svg`.
+
 ## Architecture
 
 | Folder                | Contains                                  | May depend on           |

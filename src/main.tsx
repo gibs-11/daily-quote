@@ -1,5 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
+import { registerSW } from 'virtual:pwa-register';
 
 import { createAppServices } from './application/services';
 import { createDb } from './infrastructure/db';
@@ -30,6 +31,10 @@ const services = createAppServices({
   random: mathRandom,
 });
 void requestPersistentStorage();
+// The service worker caches the whole app, so it also starts without a network.
+// A new version takes effect on the next launch: the empty `onNeedReload` stops the
+// default of reloading the page as soon as an update is ready.
+registerSW({ immediate: true, onNeedReload: () => {} });
 
 createRoot(root).render(
   <StrictMode>

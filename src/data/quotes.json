@@ -68,5 +68,2504 @@
     "author": "Ecclesiastes",
     "year": null,
     "tags": ["scripture", "time"]
+  },
+  {
+    "id": "seneca-002",
+    "text": "While we are postponing, life speeds by.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "procrastination"]
+  },
+  {
+    "id": "seneca-003",
+    "text": "Nothing, Lucilius, is ours, except time.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "time"]
+  },
+  {
+    "id": "seneca-004",
+    "text": "It is not the man who has too little, but the man who craves more, that is poor.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "wealth"]
+  },
+  {
+    "id": "seneca-005",
+    "text": "Associate with those who will make a better man of you. Welcome those whom you yourself can improve.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "friendship"]
+  },
+  {
+    "id": "seneca-006",
+    "text": "As is a tale, so is life: not how long it is, but how good it is, is what matters.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "life"]
+  },
+  {
+    "id": "seneca-007",
+    "text": "When a man does not know what harbour he is making for, no wind is the right wind.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "purpose"]
+  },
+  {
+    "id": "seneca-008",
+    "text": "Life is long if you know how to use it.",
+    "author": "Seneca",
+    "year": 49,
+    "tags": ["stoicism", "time"]
+  },
+  {
+    "id": "seneca-009",
+    "text": "It is not that we have a short space of time, but that we waste much of it.",
+    "author": "Seneca",
+    "year": 49,
+    "tags": ["stoicism", "time"]
+  },
+  {
+    "id": "seneca-010",
+    "text": "Begin at once to live, and count each separate day as a separate life.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "present"]
+  },
+  {
+    "id": "seneca-011",
+    "text": "No man was ever wise by chance.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "wisdom"]
+  },
+  {
+    "id": "seneca-012",
+    "text": "Men learn while they teach.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "learning"]
+  },
+  {
+    "id": "seneca-013",
+    "text": "The greatest remedy for anger is delay.",
+    "author": "Seneca",
+    "year": 45,
+    "tags": ["stoicism", "anger"]
+  },
+  {
+    "id": "seneca-014",
+    "text": "He who suffers before it is necessary suffers more than is necessary.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "fear"]
+  },
+  {
+    "id": "seneca-015",
+    "text": "It takes the whole of life to learn how to live.",
+    "author": "Seneca",
+    "year": 49,
+    "tags": ["stoicism", "learning"]
+  },
+  {
+    "id": "seneca-016",
+    "text": "Indulge the body only so far as is needful for good health.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "simplicity"]
+  },
+  {
+    "id": "seneca-017",
+    "text": "Each day acquire something which will fortify you against poverty, against death, indeed against other misfortunes as well.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "resilience"]
+  },
+  {
+    "id": "seneca-018",
+    "text": "The part of life we really live is small.",
+    "author": "Seneca",
+    "year": 49,
+    "tags": ["stoicism", "time"]
+  },
+  {
+    "id": "seneca-019",
+    "text": "Withdraw into yourself, as far as you can.",
+    "author": "Seneca",
+    "year": 65,
+    "tags": ["stoicism", "solitude"]
+  },
+  {
+    "id": "marcus-aurelius-002",
+    "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "thoughts"]
+  },
+  {
+    "id": "marcus-aurelius-003",
+    "text": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "obstacles"]
+  },
+  {
+    "id": "marcus-aurelius-004",
+    "text": "The best way of avenging thyself is not to become like the wrong doer.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "character"]
+  },
+  {
+    "id": "marcus-aurelius-005",
+    "text": "Do every act of thy life as if it were the last.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "mortality"]
+  },
+  {
+    "id": "marcus-aurelius-006",
+    "text": "Watch the stars in their courses and imagine yourself running alongside them.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "wonder"]
+  },
+  {
+    "id": "marcus-aurelius-007",
+    "text": "If it is not right, do not do it: if it is not true, do not say it.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "integrity"]
+  },
+  {
+    "id": "marcus-aurelius-008",
+    "text": "How much more grievous are the consequences of anger than the causes of it.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "anger"]
+  },
+  {
+    "id": "marcus-aurelius-009",
+    "text": "Never value anything as profitable to thyself which shall compel thee to break thy promise, to lose thy self-respect.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "integrity"]
+  },
+  {
+    "id": "marcus-aurelius-010",
+    "text": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "goodness"]
+  },
+  {
+    "id": "marcus-aurelius-011",
+    "text": "Adapt thyself to the things with which thy lot has been cast: and the men among whom thou hast received thy portion, love them, but do it truly, sincerely.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "love"]
+  },
+  {
+    "id": "marcus-aurelius-012",
+    "text": "Time is like a river made up of the events which happen, and a violent stream.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "time"]
+  },
+  {
+    "id": "marcus-aurelius-013",
+    "text": "The universe is transformation: life is opinion.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "change"]
+  },
+  {
+    "id": "marcus-aurelius-014",
+    "text": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "resilience"]
+  },
+  {
+    "id": "marcus-aurelius-015",
+    "text": "Do not act as if thou wert going to live ten thousand years. Death hangs over thee. While thou livest, while it is in thy power, be good.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "goodness"]
+  },
+  {
+    "id": "marcus-aurelius-016",
+    "text": "Begin the morning by saying to thyself, I shall meet with the busy-body, the ungrateful, arrogant, deceitful, envious, unsocial.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "patience"]
+  },
+  {
+    "id": "marcus-aurelius-017",
+    "text": "Short is the little time which remains to thee of life. Live as on a mountain.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "mortality"]
+  },
+  {
+    "id": "marcus-aurelius-018",
+    "text": "Do not waste the remainder of thy life in thoughts about others.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "focus"]
+  },
+  {
+    "id": "marcus-aurelius-019",
+    "text": "Receive wealth or prosperity without arrogance; and be ready to let it go.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "wealth"]
+  },
+  {
+    "id": "marcus-aurelius-020",
+    "text": "Men exist for the sake of one another. Teach them then or bear with them.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "community"]
+  },
+  {
+    "id": "marcus-aurelius-021",
+    "text": "Of human life the time is a point, and the substance is in a flux.",
+    "author": "Marcus Aurelius",
+    "year": 180,
+    "tags": ["stoicism", "change"]
+  },
+  {
+    "id": "epictetus-002",
+    "text": "Men are disturbed not by things, but by the principles and notions which they form concerning things.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "perception"]
+  },
+  {
+    "id": "epictetus-003",
+    "text": "Some things are in our control and others not.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "control"]
+  },
+  {
+    "id": "epictetus-004",
+    "text": "If you would be a good reader, read; if a writer, write.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "practice"]
+  },
+  {
+    "id": "epictetus-005",
+    "text": "It is impossible for a man to learn what he thinks he already knows.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "learning"]
+  },
+  {
+    "id": "epictetus-006",
+    "text": "No man is free who is not master of himself.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "freedom"]
+  },
+  {
+    "id": "epictetus-007",
+    "text": "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "acceptance"]
+  },
+  {
+    "id": "epictetus-008",
+    "text": "Never call yourself a philosopher, nor talk a great deal among the unlearned about theorems, but act conformably to them.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "practice"]
+  },
+  {
+    "id": "epictetus-009",
+    "text": "Freedom is not acquired by satisfying yourself with what you desire, but by destroying your desire.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "freedom"]
+  },
+  {
+    "id": "epictetus-010",
+    "text": "If anyone tells you that a certain person speaks ill of you, do not make excuses about what is said of you, but answer: \"He was ignorant of my other faults, else he would not have mentioned these alone.\"",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "humility"]
+  },
+  {
+    "id": "epictetus-011",
+    "text": "No great thing is created suddenly, any more than a bunch of grapes or a fig.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "patience"]
+  },
+  {
+    "id": "epictetus-012",
+    "text": "Never say of anything, \"I have lost it\"; but, \"I have returned it.\"",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "loss"]
+  },
+  {
+    "id": "epictetus-013",
+    "text": "It is difficulties that show what men are.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "adversity"]
+  },
+  {
+    "id": "epictetus-014",
+    "text": "Only the educated are free.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "learning"]
+  },
+  {
+    "id": "epictetus-015",
+    "text": "Make the best of what is under our control, and take the rest as its nature is.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "control"]
+  },
+  {
+    "id": "epictetus-016",
+    "text": "Remember that you are an actor in a drama, of such a kind as the author pleases to make it.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "duty"]
+  },
+  {
+    "id": "epictetus-017",
+    "text": "He is a wise man who does not grieve for the things which he has not, but rejoices for those which he has.",
+    "author": "Epictetus",
+    "year": 108,
+    "tags": ["stoicism", "gratitude"]
+  },
+  {
+    "id": "heraclitus-001",
+    "text": "You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you.",
+    "author": "Heraclitus",
+    "year": -500,
+    "tags": ["philosophy", "change"]
+  },
+  {
+    "id": "heraclitus-002",
+    "text": "A man's character is his fate.",
+    "author": "Heraclitus",
+    "year": -500,
+    "tags": ["philosophy", "character"]
+  },
+  {
+    "id": "heraclitus-003",
+    "text": "The way up and the way down are one and the same.",
+    "author": "Heraclitus",
+    "year": -500,
+    "tags": ["philosophy", "paradox"]
+  },
+  {
+    "id": "heraclitus-004",
+    "text": "Nature loves to hide.",
+    "author": "Heraclitus",
+    "year": -500,
+    "tags": ["philosophy", "nature"]
+  },
+  {
+    "id": "heraclitus-005",
+    "text": "The learning of many things teacheth not understanding.",
+    "author": "Heraclitus",
+    "year": -500,
+    "tags": ["philosophy", "learning"]
+  },
+  {
+    "id": "lao-tzu-002",
+    "text": "Knowing others is wisdom; knowing the self is enlightenment.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "self-knowledge"]
+  },
+  {
+    "id": "lao-tzu-003",
+    "text": "Mastering others is strength. Mastering the self is true power.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "self-mastery"]
+  },
+  {
+    "id": "lao-tzu-004",
+    "text": "He who knows that enough is enough will always have enough.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "contentment"]
+  },
+  {
+    "id": "lao-tzu-005",
+    "text": "The softest thing in the universe overcomes the hardest thing in the universe.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "gentleness"]
+  },
+  {
+    "id": "lao-tzu-006",
+    "text": "Those who know do not speak. Those who speak do not know.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "silence"]
+  },
+  {
+    "id": "lao-tzu-007",
+    "text": "There is nothing in the world more soft and weak than water, and yet for attacking things that are firm and strong there is nothing that can take precedence of it.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "gentleness"]
+  },
+  {
+    "id": "lao-tzu-008",
+    "text": "He who knows he has enough is rich.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "contentment"]
+  },
+  {
+    "id": "lao-tzu-009",
+    "text": "He who stands on tiptoe is not steady.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "humility"]
+  },
+  {
+    "id": "lao-tzu-010",
+    "text": "The highest good is like water.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "goodness"]
+  },
+  {
+    "id": "lao-tzu-011",
+    "text": "Thirty spokes share the wheel's hub; it is the center hole that makes it useful.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "emptiness"]
+  },
+  {
+    "id": "lao-tzu-012",
+    "text": "Manifest plainness, embrace simplicity, reduce selfishness, have few desires.",
+    "author": "Lao Tzu",
+    "year": -400,
+    "tags": ["taoism", "simplicity"]
+  },
+  {
+    "id": "confucius-002",
+    "text": "Is it not pleasant to learn with a constant perseverance and application?",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "learning"]
+  },
+  {
+    "id": "confucius-003",
+    "text": "Learning without thought is labour lost; thought without learning is perilous.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "learning"]
+  },
+  {
+    "id": "confucius-004",
+    "text": "What you do not want done to yourself, do not do to others.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "kindness"]
+  },
+  {
+    "id": "confucius-005",
+    "text": "The superior man is modest in his speech, but exceeds in his actions.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "action"]
+  },
+  {
+    "id": "confucius-006",
+    "text": "When we see men of worth, we should think of equaling them; when we see men of a contrary character, we should turn inwards and examine ourselves.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "self-examination"]
+  },
+  {
+    "id": "confucius-007",
+    "text": "When you have faults, do not fear to abandon them.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "growth"]
+  },
+  {
+    "id": "confucius-008",
+    "text": "I will not be afflicted at men's not knowing me; I will be afflicted that I do not know men.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "understanding"]
+  },
+  {
+    "id": "confucius-009",
+    "text": "To see what is right and not to do it is want of courage.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "courage"]
+  },
+  {
+    "id": "confucius-010",
+    "text": "When I walk along with two others, they may serve me as my teachers.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "learning"]
+  },
+  {
+    "id": "confucius-011",
+    "text": "The man of virtue makes the difficulty to be overcome his first business, and success only a subsequent consideration.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "virtue"]
+  },
+  {
+    "id": "confucius-012",
+    "text": "The superior man is satisfied and composed; the mean man is always full of distress.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "peace"]
+  },
+  {
+    "id": "confucius-013",
+    "text": "At fifteen, I had my mind bent on learning.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "learning"]
+  },
+  {
+    "id": "confucius-014",
+    "text": "Hold faithfulness and sincerity as first principles.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "integrity"]
+  },
+  {
+    "id": "confucius-015",
+    "text": "Virtue is not left to stand alone. He who practises it will have neighbours.",
+    "author": "Confucius",
+    "year": -479,
+    "tags": ["confucianism", "virtue"]
+  },
+  {
+    "id": "zhuangzi-001",
+    "text": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
+    "author": "Zhuangzi",
+    "year": -300,
+    "tags": ["taoism", "meaning"]
+  },
+  {
+    "id": "mencius-001",
+    "text": "The great man is he who does not lose his child's heart.",
+    "author": "Mencius",
+    "year": -300,
+    "tags": ["confucianism", "innocence"]
+  },
+  {
+    "id": "dhammapada-001",
+    "text": "All that we are is the result of what we have thought: it is founded on our thoughts, it is made up of our thoughts.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "thoughts"]
+  },
+  {
+    "id": "dhammapada-002",
+    "text": "Hatred does not cease by hatred at any time: hatred ceases by love, this is an old rule.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "love"]
+  },
+  {
+    "id": "dhammapada-003",
+    "text": "If one man conquer in battle a thousand times thousand men, and if another conquer himself, he is the greatest of conquerors.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "self-mastery"]
+  },
+  {
+    "id": "dhammapada-004",
+    "text": "Better than a thousand useless words is one useful word, hearing which one attains peace.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "speech"]
+  },
+  {
+    "id": "dhammapada-005",
+    "text": "As a solid rock is not shaken by the wind, wise people falter not amidst blame and praise.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "equanimity"]
+  },
+  {
+    "id": "dhammapada-006",
+    "text": "Let a man overcome anger by love, let him overcome evil by good.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "goodness"]
+  },
+  {
+    "id": "dhammapada-007",
+    "text": "Not to commit any sin, to do good, and to purify one's mind, that is the teaching of all the Awakened.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "practice"]
+  },
+  {
+    "id": "dhammapada-008",
+    "text": "You yourself must strive. The Buddhas only point the way.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "effort"]
+  },
+  {
+    "id": "dhammapada-009",
+    "text": "Health is the greatest of gifts, contentedness the greatest of riches.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "contentment"]
+  },
+  {
+    "id": "dhammapada-010",
+    "text": "Let no man think lightly of good, saying in his heart, It will not come nigh unto me. Even by the falling of water-drops a water-pot is filled.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "goodness"]
+  },
+  {
+    "id": "dhammapada-011",
+    "text": "The fault of others is easily perceived, but that of oneself is difficult to perceive.",
+    "author": "Dhammapada",
+    "year": null,
+    "tags": ["buddhism", "humility"]
+  },
+  {
+    "id": "bhagavad-gita-001",
+    "text": "On action alone be thy interest, never on its fruits.",
+    "author": "Bhagavad Gita",
+    "year": null,
+    "tags": ["hinduism", "action"]
+  },
+  {
+    "id": "bhagavad-gita-002",
+    "text": "Better one's own duty, though imperfect, than another's duty well performed.",
+    "author": "Bhagavad Gita",
+    "year": null,
+    "tags": ["hinduism", "duty"]
+  },
+  {
+    "id": "quran-001",
+    "text": "So, verily, with every difficulty, there is relief.",
+    "author": "Quran",
+    "year": null,
+    "tags": ["islam", "hope"]
+  },
+  {
+    "id": "quran-002",
+    "text": "On no soul doth Allah place a burden greater than it can bear.",
+    "author": "Quran",
+    "year": null,
+    "tags": ["islam", "resilience"]
+  },
+  {
+    "id": "hillel-001",
+    "text": "If I am not for myself, who will be for me? But if I am only for myself, what am I? And if not now, when?",
+    "author": "Hillel the Elder",
+    "year": null,
+    "tags": ["judaism", "purpose"]
+  },
+  {
+    "id": "hillel-002",
+    "text": "Do not judge your fellow until you have reached his place.",
+    "author": "Hillel the Elder",
+    "year": null,
+    "tags": ["judaism", "judgment"]
+  },
+  {
+    "id": "ben-zoma-001",
+    "text": "Who is wise? One who learns from every person.",
+    "author": "Ben Zoma",
+    "year": null,
+    "tags": ["judaism", "learning"]
+  },
+  {
+    "id": "ben-zoma-002",
+    "text": "Who is rich? One who is happy with his portion.",
+    "author": "Ben Zoma",
+    "year": null,
+    "tags": ["judaism", "contentment"]
+  },
+  {
+    "id": "tarfon-001",
+    "text": "It is not your duty to finish the work, but neither are you free to desist from it.",
+    "author": "Rabbi Tarfon",
+    "year": null,
+    "tags": ["judaism", "duty"]
+  },
+  {
+    "id": "shammai-001",
+    "text": "Say little and do much, and receive every man with a cheerful countenance.",
+    "author": "Shammai",
+    "year": null,
+    "tags": ["judaism", "action"]
+  },
+  {
+    "id": "augustine-001",
+    "text": "Thou madest us for Thyself, and our heart is restless, until it repose in Thee.",
+    "author": "Augustine of Hippo",
+    "year": 400,
+    "tags": ["christianity", "longing"]
+  },
+  {
+    "id": "augustine-002",
+    "text": "Give me chastity and continency, only not yet.",
+    "author": "Augustine of Hippo",
+    "year": 400,
+    "tags": ["christianity", "honesty"]
+  },
+  {
+    "id": "augustine-003",
+    "text": "Too late loved I Thee, O Thou Beauty of ancient days, yet ever new!",
+    "author": "Augustine of Hippo",
+    "year": 400,
+    "tags": ["christianity", "beauty"]
+  },
+  {
+    "id": "augustine-004",
+    "text": "Love, and do what you will.",
+    "author": "Augustine of Hippo",
+    "year": 407,
+    "tags": ["christianity", "love"]
+  },
+  {
+    "id": "thomas-a-kempis-001",
+    "text": "Man proposes, but God disposes.",
+    "author": "Thomas à Kempis",
+    "year": 1418,
+    "tags": ["christianity", "humility"]
+  },
+  {
+    "id": "thomas-a-kempis-002",
+    "text": "Be not angry that you cannot make others as you wish them to be, since you cannot make yourself as you wish to be.",
+    "author": "Thomas à Kempis",
+    "year": 1418,
+    "tags": ["christianity", "patience"]
+  },
+  {
+    "id": "thomas-a-kempis-003",
+    "text": "First keep thyself in peace, and then shalt thou be able to pacify others.",
+    "author": "Thomas à Kempis",
+    "year": 1418,
+    "tags": ["christianity", "peace"]
+  },
+  {
+    "id": "julian-of-norwich-001",
+    "text": "All shall be well, and all shall be well, and all manner of thing shall be well.",
+    "author": "Julian of Norwich",
+    "year": 1395,
+    "tags": ["christianity", "hope"]
+  },
+  {
+    "id": "teresa-of-avila-001",
+    "text": "Let nothing disturb thee, nothing affright thee; all things are passing; God never changeth.",
+    "author": "Teresa of Ávila",
+    "year": null,
+    "tags": ["christianity", "peace"]
+  },
+  {
+    "id": "thomas-merton-001",
+    "text": "We are not at peace with others because we are not at peace with ourselves, and we are not at peace with ourselves because we are not at peace with God.",
+    "author": "Thomas Merton",
+    "year": 1955,
+    "tags": ["christianity", "peace"]
+  },
+  {
+    "id": "thich-nhat-hanh-001",
+    "text": "Waking up this morning, I smile. Twenty-four brand new hours are before me.",
+    "author": "Thich Nhat Hanh",
+    "year": 1991,
+    "tags": ["buddhism", "mindfulness"]
+  },
+  {
+    "id": "proverbs-001",
+    "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "speech"]
+  },
+  {
+    "id": "proverbs-002",
+    "text": "Pride goeth before destruction, and an haughty spirit before a fall.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "humility"]
+  },
+  {
+    "id": "proverbs-003",
+    "text": "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "friendship"]
+  },
+  {
+    "id": "proverbs-004",
+    "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "joy"]
+  },
+  {
+    "id": "proverbs-005",
+    "text": "Where there is no vision, the people perish.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "purpose"]
+  },
+  {
+    "id": "proverbs-006",
+    "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "upbringing"]
+  },
+  {
+    "id": "proverbs-007",
+    "text": "Go to the ant, thou sluggard; consider her ways, and be wise.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "diligence"]
+  },
+  {
+    "id": "proverbs-008",
+    "text": "Keep thy heart with all diligence; for out of it are the issues of life.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "heart"]
+  },
+  {
+    "id": "proverbs-009",
+    "text": "A word fitly spoken is like apples of gold in pictures of silver.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "speech"]
+  },
+  {
+    "id": "proverbs-010",
+    "text": "Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "love"]
+  },
+  {
+    "id": "proverbs-011",
+    "text": "As in water face answereth to face, so the heart of man to man.",
+    "author": "Proverbs",
+    "year": null,
+    "tags": ["scripture", "heart"]
+  },
+  {
+    "id": "psalms-001",
+    "text": "Be still, and know that I am God.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "stillness"]
+  },
+  {
+    "id": "psalms-002",
+    "text": "Weeping may endure for a night, but joy cometh in the morning.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "hope"]
+  },
+  {
+    "id": "psalms-003",
+    "text": "Teach us to number our days, that we may apply our hearts unto wisdom.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "time"]
+  },
+  {
+    "id": "psalms-004",
+    "text": "This is the day which the Lord hath made; we will rejoice and be glad in it.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "joy"]
+  },
+  {
+    "id": "psalms-005",
+    "text": "The Lord is my shepherd; I shall not want.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "trust"]
+  },
+  {
+    "id": "psalms-006",
+    "text": "Create in me a clean heart, O God; and renew a right spirit within me.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "renewal"]
+  },
+  {
+    "id": "psalms-007",
+    "text": "I will lift up mine eyes unto the hills, from whence cometh my help.",
+    "author": "Psalms",
+    "year": null,
+    "tags": ["scripture", "hope"]
+  },
+  {
+    "id": "ecclesiastes-002",
+    "text": "Whatsoever thy hand findeth to do, do it with thy might.",
+    "author": "Ecclesiastes",
+    "year": null,
+    "tags": ["scripture", "diligence"]
+  },
+  {
+    "id": "ecclesiastes-003",
+    "text": "Cast thy bread upon the waters: for thou shalt find it after many days.",
+    "author": "Ecclesiastes",
+    "year": null,
+    "tags": ["scripture", "generosity"]
+  },
+  {
+    "id": "ecclesiastes-004",
+    "text": "The race is not to the swift, nor the battle to the strong.",
+    "author": "Ecclesiastes",
+    "year": null,
+    "tags": ["scripture", "chance"]
+  },
+  {
+    "id": "ecclesiastes-005",
+    "text": "There is no new thing under the sun.",
+    "author": "Ecclesiastes",
+    "year": null,
+    "tags": ["scripture", "time"]
+  },
+  {
+    "id": "matthew-001",
+    "text": "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "present"]
+  },
+  {
+    "id": "matthew-002",
+    "text": "Blessed are the peacemakers: for they shall be called the children of God.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "peace"]
+  },
+  {
+    "id": "matthew-003",
+    "text": "For where your treasure is, there will your heart be also.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "heart"]
+  },
+  {
+    "id": "matthew-004",
+    "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "seeking"]
+  },
+  {
+    "id": "matthew-005",
+    "text": "Judge not, that ye be not judged.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "judgment"]
+  },
+  {
+    "id": "matthew-006",
+    "text": "Let your light so shine before men, that they may see your good works.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "goodness"]
+  },
+  {
+    "id": "matthew-007",
+    "text": "Blessed are the meek: for they shall inherit the earth.",
+    "author": "Matthew",
+    "year": null,
+    "tags": ["scripture", "humility"]
+  },
+  {
+    "id": "luke-001",
+    "text": "For unto whomsoever much is given, of him shall be much required.",
+    "author": "Luke",
+    "year": null,
+    "tags": ["scripture", "responsibility"]
+  },
+  {
+    "id": "john-001",
+    "text": "And ye shall know the truth, and the truth shall make you free.",
+    "author": "John",
+    "year": null,
+    "tags": ["scripture", "truth"]
+  },
+  {
+    "id": "romans-001",
+    "text": "Be not overcome of evil, but overcome evil with good.",
+    "author": "Romans",
+    "year": null,
+    "tags": ["scripture", "goodness"]
+  },
+  {
+    "id": "1-corinthians-001",
+    "text": "Charity suffereth long, and is kind.",
+    "author": "1 Corinthians",
+    "year": null,
+    "tags": ["scripture", "love"]
+  },
+  {
+    "id": "1-corinthians-002",
+    "text": "For now we see through a glass, darkly; but then face to face.",
+    "author": "1 Corinthians",
+    "year": null,
+    "tags": ["scripture", "understanding"]
+  },
+  {
+    "id": "micah-001",
+    "text": "What doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?",
+    "author": "Micah",
+    "year": null,
+    "tags": ["scripture", "justice"]
+  },
+  {
+    "id": "isaiah-001",
+    "text": "They that wait upon the Lord shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.",
+    "author": "Isaiah",
+    "year": null,
+    "tags": ["scripture", "strength"]
+  },
+  {
+    "id": "james-001",
+    "text": "Let every man be swift to hear, slow to speak, slow to wrath.",
+    "author": "James",
+    "year": null,
+    "tags": ["scripture", "listening"]
+  },
+  {
+    "id": "gibran-001",
+    "text": "Your children are not your children. They are the sons and daughters of Life's longing for itself.",
+    "author": "Kahlil Gibran",
+    "year": 1923,
+    "tags": ["spirituality", "parenthood"]
+  },
+  {
+    "id": "gibran-002",
+    "text": "Work is love made visible.",
+    "author": "Kahlil Gibran",
+    "year": 1923,
+    "tags": ["spirituality", "work"]
+  },
+  {
+    "id": "gibran-003",
+    "text": "The deeper that sorrow carves into your being, the more joy you can contain.",
+    "author": "Kahlil Gibran",
+    "year": 1923,
+    "tags": ["spirituality", "sorrow"]
+  },
+  {
+    "id": "gibran-004",
+    "text": "You give but little when you give of your possessions. It is when you give of yourself that you truly give.",
+    "author": "Kahlil Gibran",
+    "year": 1923,
+    "tags": ["spirituality", "generosity"]
+  },
+  {
+    "id": "tagore-001",
+    "text": "Faith is the bird that feels the light and sings when the dawn is still dark.",
+    "author": "Rabindranath Tagore",
+    "year": 1928,
+    "tags": ["poetry", "faith"]
+  },
+  {
+    "id": "tagore-002",
+    "text": "Clouds come floating into my life, no longer to carry rain or usher storm, but to add colour to my sunset sky.",
+    "author": "Rabindranath Tagore",
+    "year": 1916,
+    "tags": ["poetry", "ageing"]
+  },
+  {
+    "id": "tagore-003",
+    "text": "If you shed tears when you miss the sun, you also miss the stars.",
+    "author": "Rabindranath Tagore",
+    "year": 1916,
+    "tags": ["poetry", "sorrow"]
+  },
+  {
+    "id": "tagore-004",
+    "text": "Let life be beautiful like summer flowers and death like autumn leaves.",
+    "author": "Rabindranath Tagore",
+    "year": 1916,
+    "tags": ["poetry", "mortality"]
+  },
+  {
+    "id": "king-001",
+    "text": "Darkness cannot drive out darkness; only light can do that. Hate cannot drive out hate; only love can do that.",
+    "author": "Martin Luther King Jr.",
+    "year": 1963,
+    "tags": ["spirituality", "love"]
+  },
+  {
+    "id": "cs-lewis-001",
+    "text": "Friendship is born at the moment when one man says to another: \"What! You too? I thought that no one but myself...\"",
+    "author": "C. S. Lewis",
+    "year": 1960,
+    "tags": ["literature", "friendship"]
+  },
+  {
+    "id": "chesterton-001",
+    "text": "Angels can fly because they take themselves lightly.",
+    "author": "G. K. Chesterton",
+    "year": 1908,
+    "tags": ["literature", "lightness"]
+  },
+  {
+    "id": "franklin-001",
+    "text": "Well done is better than well said.",
+    "author": "Benjamin Franklin",
+    "year": 1737,
+    "tags": ["wisdom", "action"]
+  },
+  {
+    "id": "franklin-002",
+    "text": "Lost time is never found again.",
+    "author": "Benjamin Franklin",
+    "year": 1748,
+    "tags": ["wisdom", "time"]
+  },
+  {
+    "id": "franklin-003",
+    "text": "Early to bed and early to rise, makes a man healthy, wealthy and wise.",
+    "author": "Benjamin Franklin",
+    "year": 1735,
+    "tags": ["wisdom", "habits"]
+  },
+  {
+    "id": "franklin-004",
+    "text": "Little strokes fell great oaks.",
+    "author": "Benjamin Franklin",
+    "year": 1750,
+    "tags": ["wisdom", "persistence"]
+  },
+  {
+    "id": "franklin-005",
+    "text": "Diligence is the mother of good luck.",
+    "author": "Benjamin Franklin",
+    "year": 1736,
+    "tags": ["wisdom", "diligence"]
+  },
+  {
+    "id": "socrates-001",
+    "text": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "year": -399,
+    "tags": ["philosophy", "self-examination"]
+  },
+  {
+    "id": "socrates-002",
+    "text": "I neither know nor think that I know.",
+    "author": "Socrates",
+    "year": -399,
+    "tags": ["philosophy", "humility"]
+  },
+  {
+    "id": "plato-001",
+    "text": "The beginning is the most important part of any work.",
+    "author": "Plato",
+    "year": -375,
+    "tags": ["philosophy", "beginnings"]
+  },
+  {
+    "id": "plato-002",
+    "text": "Wonder is the feeling of a philosopher, and philosophy begins in wonder.",
+    "author": "Plato",
+    "year": -369,
+    "tags": ["philosophy", "wonder"]
+  },
+  {
+    "id": "aristotle-001",
+    "text": "One swallow does not make a summer, nor does one day; and so too one day, or a short time, does not make a man blessed and happy.",
+    "author": "Aristotle",
+    "year": -340,
+    "tags": ["philosophy", "happiness"]
+  },
+  {
+    "id": "aristotle-002",
+    "text": "For the things we have to learn before we can do them, we learn by doing them.",
+    "author": "Aristotle",
+    "year": -340,
+    "tags": ["philosophy", "practice"]
+  },
+  {
+    "id": "aristotle-003",
+    "text": "Anyone can get angry—that is easy; but to do this to the right person, to the right extent, at the right time, with the right motive, and in the right way, that is not for everyone, nor is it easy.",
+    "author": "Aristotle",
+    "year": -340,
+    "tags": ["philosophy", "anger"]
+  },
+  {
+    "id": "aristotle-004",
+    "text": "What is a friend? A single soul dwelling in two bodies.",
+    "author": "Aristotle",
+    "year": null,
+    "tags": ["philosophy", "friendship"]
+  },
+  {
+    "id": "aristotle-005",
+    "text": "All men by nature desire to know.",
+    "author": "Aristotle",
+    "year": -350,
+    "tags": ["philosophy", "curiosity"]
+  },
+  {
+    "id": "aristotle-006",
+    "text": "Man is by nature a political animal.",
+    "author": "Aristotle",
+    "year": -350,
+    "tags": ["philosophy", "community"]
+  },
+  {
+    "id": "aristotle-007",
+    "text": "The roots of education are bitter, but the fruit is sweet.",
+    "author": "Aristotle",
+    "year": null,
+    "tags": ["philosophy", "learning"]
+  },
+  {
+    "id": "aristotle-008",
+    "text": "Hope is a waking dream.",
+    "author": "Aristotle",
+    "year": null,
+    "tags": ["philosophy", "hope"]
+  },
+  {
+    "id": "epicurus-001",
+    "text": "Death is nothing to us.",
+    "author": "Epicurus",
+    "year": -300,
+    "tags": ["philosophy", "mortality"]
+  },
+  {
+    "id": "epicurus-002",
+    "text": "Do not spoil what you have by desiring what you have not; remember that what you now have was once among the things you only hoped for.",
+    "author": "Epicurus",
+    "year": -300,
+    "tags": ["philosophy", "gratitude"]
+  },
+  {
+    "id": "epicurus-003",
+    "text": "Of all the means which wisdom acquires to ensure happiness throughout the whole of life, by far the most important is friendship.",
+    "author": "Epicurus",
+    "year": -300,
+    "tags": ["philosophy", "friendship"]
+  },
+  {
+    "id": "epicurus-004",
+    "text": "Nothing is enough for the man to whom enough is too little.",
+    "author": "Epicurus",
+    "year": -300,
+    "tags": ["philosophy", "contentment"]
+  },
+  {
+    "id": "epicurus-005",
+    "text": "It is not so much our friends' help that helps us, as the confidence of their help.",
+    "author": "Epicurus",
+    "year": -300,
+    "tags": ["philosophy", "friendship"]
+  },
+  {
+    "id": "cicero-001",
+    "text": "To be ignorant of what occurred before you were born is to remain always a child.",
+    "author": "Cicero",
+    "year": -46,
+    "tags": ["philosophy", "history"]
+  },
+  {
+    "id": "cicero-002",
+    "text": "Gratitude is not only the greatest of virtues, but the parent of all the others.",
+    "author": "Cicero",
+    "year": -54,
+    "tags": ["philosophy", "gratitude"]
+  },
+  {
+    "id": "boethius-001",
+    "text": "Nothing is miserable unless you think it so; and on the other hand, nothing brings happiness unless you are content with it.",
+    "author": "Boethius",
+    "year": 524,
+    "tags": ["philosophy", "perception"]
+  },
+  {
+    "id": "horace-001",
+    "text": "Seize the day, put no trust in the morrow.",
+    "author": "Horace",
+    "year": -23,
+    "tags": ["poetry", "present"]
+  },
+  {
+    "id": "ovid-001",
+    "text": "Be patient and tough; some day this pain will be useful to you.",
+    "author": "Ovid",
+    "year": -16,
+    "tags": ["poetry", "resilience"]
+  },
+  {
+    "id": "virgil-001",
+    "text": "Perhaps one day it will please us to remember even these things.",
+    "author": "Virgil",
+    "year": -19,
+    "tags": ["poetry", "memory"]
+  },
+  {
+    "id": "montaigne-001",
+    "text": "The greatest thing in the world is to know how to belong to oneself.",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "self-knowledge"]
+  },
+  {
+    "id": "montaigne-002",
+    "text": "Nothing fixes a thing so intensely in the memory as the wish to forget it.",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "memory"]
+  },
+  {
+    "id": "montaigne-003",
+    "text": "He who fears he shall suffer, already suffers what he fears.",
+    "author": "Michel de Montaigne",
+    "year": 1588,
+    "tags": ["philosophy", "fear"]
+  },
+  {
+    "id": "montaigne-004",
+    "text": "What do I know?",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "doubt"]
+  },
+  {
+    "id": "montaigne-005",
+    "text": "To study philosophy is to learn to die.",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "mortality"]
+  },
+  {
+    "id": "montaigne-006",
+    "text": "When I play with my cat, who knows if I am not a pastime to her more than she is to me?",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "humility"]
+  },
+  {
+    "id": "montaigne-007",
+    "text": "Every man bears the whole form of the human condition.",
+    "author": "Michel de Montaigne",
+    "year": 1588,
+    "tags": ["philosophy", "humanity"]
+  },
+  {
+    "id": "montaigne-008",
+    "text": "There is no knowledge so hard to acquire as the knowledge of how to live this life well and naturally.",
+    "author": "Michel de Montaigne",
+    "year": 1588,
+    "tags": ["philosophy", "life"]
+  },
+  {
+    "id": "montaigne-009",
+    "text": "I quote others only the better to express myself.",
+    "author": "Michel de Montaigne",
+    "year": 1580,
+    "tags": ["philosophy", "writing"]
+  },
+  {
+    "id": "pascal-001",
+    "text": "The heart has its reasons which reason does not know.",
+    "author": "Blaise Pascal",
+    "year": 1670,
+    "tags": ["philosophy", "heart"]
+  },
+  {
+    "id": "pascal-002",
+    "text": "All the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
+    "author": "Blaise Pascal",
+    "year": 1670,
+    "tags": ["philosophy", "solitude"]
+  },
+  {
+    "id": "pascal-003",
+    "text": "I have made this letter longer than usual, because I lack the time to make it short.",
+    "author": "Blaise Pascal",
+    "year": 1657,
+    "tags": ["philosophy", "writing"]
+  },
+  {
+    "id": "pascal-004",
+    "text": "Man is but a reed, the most feeble thing in nature; but he is a thinking reed.",
+    "author": "Blaise Pascal",
+    "year": 1670,
+    "tags": ["philosophy", "thought"]
+  },
+  {
+    "id": "spinoza-001",
+    "text": "All things excellent are as difficult as they are rare.",
+    "author": "Baruch Spinoza",
+    "year": 1677,
+    "tags": ["philosophy", "excellence"]
+  },
+  {
+    "id": "la-rochefoucauld-001",
+    "text": "We all have strength enough to endure the misfortunes of others.",
+    "author": "François de La Rochefoucauld",
+    "year": 1665,
+    "tags": ["philosophy", "empathy"]
+  },
+  {
+    "id": "la-rochefoucauld-002",
+    "text": "Hypocrisy is the homage which vice pays to virtue.",
+    "author": "François de La Rochefoucauld",
+    "year": 1665,
+    "tags": ["philosophy", "virtue"]
+  },
+  {
+    "id": "la-rochefoucauld-003",
+    "text": "We are never so happy nor so unhappy as we imagine.",
+    "author": "François de La Rochefoucauld",
+    "year": 1665,
+    "tags": ["philosophy", "perception"]
+  },
+  {
+    "id": "bacon-001",
+    "text": "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+    "author": "Francis Bacon",
+    "year": 1625,
+    "tags": ["philosophy", "reading"]
+  },
+  {
+    "id": "bacon-002",
+    "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+    "author": "Francis Bacon",
+    "year": 1625,
+    "tags": ["philosophy", "reading"]
+  },
+  {
+    "id": "bacon-003",
+    "text": "A wise man will make more opportunities than he finds.",
+    "author": "Francis Bacon",
+    "year": 1625,
+    "tags": ["philosophy", "opportunity"]
+  },
+  {
+    "id": "voltaire-001",
+    "text": "The best is the enemy of the good.",
+    "author": "Voltaire",
+    "year": 1772,
+    "tags": ["philosophy", "perfectionism"]
+  },
+  {
+    "id": "voltaire-002",
+    "text": "We must cultivate our garden.",
+    "author": "Voltaire",
+    "year": 1759,
+    "tags": ["philosophy", "work"]
+  },
+  {
+    "id": "kant-001",
+    "text": "Two things fill the mind with ever new and increasing admiration and awe: the starry heavens above me and the moral law within me.",
+    "author": "Immanuel Kant",
+    "year": 1788,
+    "tags": ["philosophy", "wonder"]
+  },
+  {
+    "id": "schopenhauer-001",
+    "text": "Every man takes the limits of his own field of vision for the limits of the world.",
+    "author": "Arthur Schopenhauer",
+    "year": 1851,
+    "tags": ["philosophy", "perspective"]
+  },
+  {
+    "id": "schopenhauer-002",
+    "text": "Mostly it is loss which teaches us about the worth of things.",
+    "author": "Arthur Schopenhauer",
+    "year": 1851,
+    "tags": ["philosophy", "loss"]
+  },
+  {
+    "id": "kierkegaard-001",
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard",
+    "year": 1843,
+    "tags": ["philosophy", "life"]
+  },
+  {
+    "id": "kierkegaard-002",
+    "text": "Anxiety is the dizziness of freedom.",
+    "author": "Søren Kierkegaard",
+    "year": 1844,
+    "tags": ["philosophy", "freedom"]
+  },
+  {
+    "id": "nietzsche-001",
+    "text": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche",
+    "year": 1889,
+    "tags": ["philosophy", "purpose"]
+  },
+  {
+    "id": "nietzsche-002",
+    "text": "One must still have chaos in oneself to be able to give birth to a dancing star.",
+    "author": "Friedrich Nietzsche",
+    "year": 1883,
+    "tags": ["philosophy", "creativity"]
+  },
+  {
+    "id": "nietzsche-003",
+    "text": "Without music, life would be a mistake.",
+    "author": "Friedrich Nietzsche",
+    "year": 1889,
+    "tags": ["philosophy", "music"]
+  },
+  {
+    "id": "nietzsche-004",
+    "text": "What does not destroy me, makes me stronger.",
+    "author": "Friedrich Nietzsche",
+    "year": 1889,
+    "tags": ["philosophy", "resilience"]
+  },
+  {
+    "id": "nietzsche-005",
+    "text": "Whoever fights monsters should see to it that in the process he does not become a monster. And if you gaze long into an abyss, the abyss also gazes into you.",
+    "author": "Friedrich Nietzsche",
+    "year": 1886,
+    "tags": ["philosophy", "character"]
+  },
+  {
+    "id": "nietzsche-006",
+    "text": "You shall become the person you are.",
+    "author": "Friedrich Nietzsche",
+    "year": 1882,
+    "tags": ["philosophy", "becoming"]
+  },
+  {
+    "id": "william-james-001",
+    "text": "The art of being wise is the art of knowing what to overlook.",
+    "author": "William James",
+    "year": 1890,
+    "tags": ["philosophy", "wisdom"]
+  },
+  {
+    "id": "russell-001",
+    "text": "The good life is one inspired by love and guided by knowledge.",
+    "author": "Bertrand Russell",
+    "year": 1925,
+    "tags": ["philosophy", "love"]
+  },
+  {
+    "id": "russell-002",
+    "text": "The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt.",
+    "author": "Bertrand Russell",
+    "year": 1933,
+    "tags": ["philosophy", "doubt"]
+  },
+  {
+    "id": "russell-003",
+    "text": "To be able to fill leisure intelligently is the last product of civilization.",
+    "author": "Bertrand Russell",
+    "year": 1930,
+    "tags": ["philosophy", "leisure"]
+  },
+  {
+    "id": "simone-weil-001",
+    "text": "Attention is the rarest and purest form of generosity.",
+    "author": "Simone Weil",
+    "year": 1942,
+    "tags": ["philosophy", "attention"]
+  },
+  {
+    "id": "frankl-001",
+    "text": "Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way.",
+    "author": "Viktor Frankl",
+    "year": 1946,
+    "tags": ["philosophy", "freedom"]
+  },
+  {
+    "id": "frankl-002",
+    "text": "When we are no longer able to change a situation, we are challenged to change ourselves.",
+    "author": "Viktor Frankl",
+    "year": 1946,
+    "tags": ["philosophy", "change"]
+  },
+  {
+    "id": "einstein-001",
+    "text": "Life is like riding a bicycle. To keep your balance you must keep moving.",
+    "author": "Albert Einstein",
+    "year": 1930,
+    "tags": ["science", "balance"]
+  },
+  {
+    "id": "einstein-002",
+    "text": "The important thing is not to stop questioning. Curiosity has its own reason for existing.",
+    "author": "Albert Einstein",
+    "year": 1955,
+    "tags": ["science", "curiosity"]
+  },
+  {
+    "id": "emerson-001",
+    "text": "Trust thyself: every heart vibrates to that iron string.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "self-reliance"]
+  },
+  {
+    "id": "emerson-002",
+    "text": "A foolish consistency is the hobgoblin of little minds.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "consistency"]
+  },
+  {
+    "id": "emerson-003",
+    "text": "Nothing can bring you peace but yourself.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "peace"]
+  },
+  {
+    "id": "emerson-004",
+    "text": "The years teach much which the days never know.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1844,
+    "tags": ["essays", "time"]
+  },
+  {
+    "id": "emerson-005",
+    "text": "The only way to have a friend is to be one.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "friendship"]
+  },
+  {
+    "id": "emerson-006",
+    "text": "Every artist was first an amateur.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1876,
+    "tags": ["essays", "beginnings"]
+  },
+  {
+    "id": "emerson-007",
+    "text": "Nothing great was ever achieved without enthusiasm.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "enthusiasm"]
+  },
+  {
+    "id": "emerson-008",
+    "text": "Write it on your heart that every day is the best day in the year.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1870,
+    "tags": ["essays", "present"]
+  },
+  {
+    "id": "emerson-009",
+    "text": "Hitch your wagon to a star.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1870,
+    "tags": ["essays", "ambition"]
+  },
+  {
+    "id": "emerson-010",
+    "text": "The ancestor of every action is a thought.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "thoughts"]
+  },
+  {
+    "id": "emerson-011",
+    "text": "Shallow men believe in luck. Strong men believe in cause and effect.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1860,
+    "tags": ["essays", "responsibility"]
+  },
+  {
+    "id": "emerson-012",
+    "text": "The reward of a thing well done is to have done it.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1844,
+    "tags": ["essays", "work"]
+  },
+  {
+    "id": "emerson-013",
+    "text": "In every work of genius we recognize our own rejected thoughts.",
+    "author": "Ralph Waldo Emerson",
+    "year": 1841,
+    "tags": ["essays", "self-reliance"]
+  },
+  {
+    "id": "thoreau-002",
+    "text": "I went to the woods because I wished to live deliberately, to front only the essential facts of life.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "purpose"]
+  },
+  {
+    "id": "thoreau-003",
+    "text": "The mass of men lead lives of quiet desperation.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "despair"]
+  },
+  {
+    "id": "thoreau-004",
+    "text": "Our life is frittered away by detail. Simplify, simplify.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "simplicity"]
+  },
+  {
+    "id": "thoreau-005",
+    "text": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "individuality"]
+  },
+  {
+    "id": "thoreau-006",
+    "text": "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "dreams"]
+  },
+  {
+    "id": "thoreau-007",
+    "text": "A man is rich in proportion to the number of things which he can afford to let alone.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "wealth"]
+  },
+  {
+    "id": "thoreau-008",
+    "text": "Heaven is under our feet as well as over our heads.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "nature"]
+  },
+  {
+    "id": "thoreau-009",
+    "text": "Things do not change; we change.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "change"]
+  },
+  {
+    "id": "thoreau-010",
+    "text": "Beware of all enterprises that require new clothes.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "simplicity"]
+  },
+  {
+    "id": "thoreau-011",
+    "text": "Time is but the stream I go a-fishing in.",
+    "author": "Henry David Thoreau",
+    "year": 1854,
+    "tags": ["literature", "time"]
+  },
+  {
+    "id": "thoreau-012",
+    "text": "Our truest life is when we are in dreams awake.",
+    "author": "Henry David Thoreau",
+    "year": 1849,
+    "tags": ["literature", "dreams"]
+  },
+  {
+    "id": "shakespeare-002",
+    "text": "This above all: to thine own self be true.",
+    "author": "William Shakespeare",
+    "year": 1600,
+    "tags": ["literature", "integrity"]
+  },
+  {
+    "id": "shakespeare-003",
+    "text": "All the world's a stage, and all the men and women merely players.",
+    "author": "William Shakespeare",
+    "year": 1599,
+    "tags": ["literature", "life"]
+  },
+  {
+    "id": "shakespeare-004",
+    "text": "We are such stuff as dreams are made on, and our little life is rounded with a sleep.",
+    "author": "William Shakespeare",
+    "year": 1611,
+    "tags": ["literature", "dreams"]
+  },
+  {
+    "id": "shakespeare-005",
+    "text": "The fault, dear Brutus, is not in our stars, but in ourselves.",
+    "author": "William Shakespeare",
+    "year": 1599,
+    "tags": ["literature", "responsibility"]
+  },
+  {
+    "id": "shakespeare-006",
+    "text": "Our doubts are traitors, and make us lose the good we oft might win, by fearing to attempt.",
+    "author": "William Shakespeare",
+    "year": 1604,
+    "tags": ["literature", "doubt"]
+  },
+  {
+    "id": "shakespeare-007",
+    "text": "Love all, trust a few, do wrong to none.",
+    "author": "William Shakespeare",
+    "year": 1605,
+    "tags": ["literature", "trust"]
+  },
+  {
+    "id": "shakespeare-008",
+    "text": "What's past is prologue.",
+    "author": "William Shakespeare",
+    "year": 1611,
+    "tags": ["literature", "beginnings"]
+  },
+  {
+    "id": "shakespeare-009",
+    "text": "The quality of mercy is not strain'd; it droppeth as the gentle rain from heaven.",
+    "author": "William Shakespeare",
+    "year": 1598,
+    "tags": ["literature", "mercy"]
+  },
+  {
+    "id": "shakespeare-010",
+    "text": "Give every man thy ear, but few thy voice.",
+    "author": "William Shakespeare",
+    "year": 1600,
+    "tags": ["literature", "listening"]
+  },
+  {
+    "id": "shakespeare-011",
+    "text": "How far that little candle throws his beams! So shines a good deed in a naughty world.",
+    "author": "William Shakespeare",
+    "year": 1598,
+    "tags": ["literature", "goodness"]
+  },
+  {
+    "id": "shakespeare-012",
+    "text": "Some are born great, some achieve greatness, and some have greatness thrust upon 'em.",
+    "author": "William Shakespeare",
+    "year": 1601,
+    "tags": ["literature", "greatness"]
+  },
+  {
+    "id": "shakespeare-013",
+    "text": "The course of true love never did run smooth.",
+    "author": "William Shakespeare",
+    "year": 1595,
+    "tags": ["literature", "love"]
+  },
+  {
+    "id": "shakespeare-014",
+    "text": "Things won are done; joy's soul lies in the doing.",
+    "author": "William Shakespeare",
+    "year": 1602,
+    "tags": ["literature", "work"]
+  },
+  {
+    "id": "shakespeare-015",
+    "text": "Sweet are the uses of adversity.",
+    "author": "William Shakespeare",
+    "year": 1599,
+    "tags": ["literature", "adversity"]
+  },
+  {
+    "id": "shakespeare-016",
+    "text": "Though she be but little, she is fierce.",
+    "author": "William Shakespeare",
+    "year": 1595,
+    "tags": ["literature", "courage"]
+  },
+  {
+    "id": "shakespeare-017",
+    "text": "Ignorance is the curse of God; knowledge the wing wherewith we fly to heaven.",
+    "author": "William Shakespeare",
+    "year": 1591,
+    "tags": ["literature", "knowledge"]
+  },
+  {
+    "id": "shakespeare-018",
+    "text": "There is a tide in the affairs of men, which, taken at the flood, leads on to fortune.",
+    "author": "William Shakespeare",
+    "year": 1599,
+    "tags": ["literature", "opportunity"]
+  },
+  {
+    "id": "shakespeare-019",
+    "text": "Words without thoughts never to heaven go.",
+    "author": "William Shakespeare",
+    "year": 1600,
+    "tags": ["literature", "sincerity"]
+  },
+  {
+    "id": "whitman-001",
+    "text": "Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)",
+    "author": "Walt Whitman",
+    "year": 1855,
+    "tags": ["poetry", "self"]
+  },
+  {
+    "id": "whitman-002",
+    "text": "Re-examine all you have been told at school or church or in any book, dismiss whatever insults your own soul.",
+    "author": "Walt Whitman",
+    "year": 1855,
+    "tags": ["poetry", "independence"]
+  },
+  {
+    "id": "whitman-003",
+    "text": "I exist as I am, that is enough.",
+    "author": "Walt Whitman",
+    "year": 1855,
+    "tags": ["poetry", "self"]
+  },
+  {
+    "id": "whitman-004",
+    "text": "Resist much, obey little.",
+    "author": "Walt Whitman",
+    "year": 1860,
+    "tags": ["poetry", "independence"]
+  },
+  {
+    "id": "dickinson-001",
+    "text": "\"Hope\" is the thing with feathers—that perches in the soul.",
+    "author": "Emily Dickinson",
+    "year": 1861,
+    "tags": ["poetry", "hope"]
+  },
+  {
+    "id": "dickinson-002",
+    "text": "Forever is composed of Nows.",
+    "author": "Emily Dickinson",
+    "year": 1862,
+    "tags": ["poetry", "present"]
+  },
+  {
+    "id": "dickinson-003",
+    "text": "Tell all the truth but tell it slant.",
+    "author": "Emily Dickinson",
+    "year": 1872,
+    "tags": ["poetry", "truth"]
+  },
+  {
+    "id": "dickinson-004",
+    "text": "I dwell in Possibility.",
+    "author": "Emily Dickinson",
+    "year": 1862,
+    "tags": ["poetry", "possibility"]
+  },
+  {
+    "id": "dickinson-005",
+    "text": "That it will never come again is what makes life so sweet.",
+    "author": "Emily Dickinson",
+    "year": 1872,
+    "tags": ["poetry", "mortality"]
+  },
+  {
+    "id": "frost-001",
+    "text": "Two roads diverged in a wood, and I—I took the one less traveled by, and that has made all the difference.",
+    "author": "Robert Frost",
+    "year": 1916,
+    "tags": ["poetry", "choices"]
+  },
+  {
+    "id": "frost-002",
+    "text": "The best way out is always through.",
+    "author": "Robert Frost",
+    "year": 1914,
+    "tags": ["poetry", "perseverance"]
+  },
+  {
+    "id": "frost-003",
+    "text": "In three words I can sum up everything I've learned about life: it goes on.",
+    "author": "Robert Frost",
+    "year": 1954,
+    "tags": ["poetry", "life"]
+  },
+  {
+    "id": "mary-oliver-001",
+    "text": "Tell me, what is it you plan to do with your one wild and precious life?",
+    "author": "Mary Oliver",
+    "year": 1990,
+    "tags": ["poetry", "purpose"]
+  },
+  {
+    "id": "tolstoy-001",
+    "text": "All happy families are alike; each unhappy family is unhappy in its own way.",
+    "author": "Leo Tolstoy",
+    "year": 1877,
+    "tags": ["literature", "family"]
+  },
+  {
+    "id": "tolstoy-002",
+    "text": "The two most powerful warriors are patience and time.",
+    "author": "Leo Tolstoy",
+    "year": 1869,
+    "tags": ["literature", "patience"]
+  },
+  {
+    "id": "tolstoy-003",
+    "text": "There is no greatness where there is not simplicity, goodness, and truth.",
+    "author": "Leo Tolstoy",
+    "year": 1869,
+    "tags": ["literature", "greatness"]
+  },
+  {
+    "id": "tolstoy-004",
+    "text": "Spring is the time of plans and projects.",
+    "author": "Leo Tolstoy",
+    "year": 1877,
+    "tags": ["literature", "seasons"]
+  },
+  {
+    "id": "dostoevsky-002",
+    "text": "The soul is healed by being with children.",
+    "author": "Fyodor Dostoevsky",
+    "year": 1869,
+    "tags": ["literature", "children"]
+  },
+  {
+    "id": "dostoevsky-003",
+    "text": "Above all, don't lie to yourself.",
+    "author": "Fyodor Dostoevsky",
+    "year": 1880,
+    "tags": ["literature", "honesty"]
+  },
+  {
+    "id": "dostoevsky-004",
+    "text": "Beauty will save the world.",
+    "author": "Fyodor Dostoevsky",
+    "year": 1869,
+    "tags": ["literature", "beauty"]
+  },
+  {
+    "id": "dostoevsky-005",
+    "text": "Love all God's creation, the whole and every grain of sand in it.",
+    "author": "Fyodor Dostoevsky",
+    "year": 1880,
+    "tags": ["literature", "love"]
+  },
+  {
+    "id": "goethe-001",
+    "text": "One ought, every day at least, to hear a little song, read a good poem, see a fine picture, and, if it were possible, to speak a few reasonable words.",
+    "author": "Johann Wolfgang von Goethe",
+    "year": 1795,
+    "tags": ["literature", "beauty"]
+  },
+  {
+    "id": "goethe-002",
+    "text": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+    "author": "Johann Wolfgang von Goethe",
+    "year": 1829,
+    "tags": ["literature", "action"]
+  },
+  {
+    "id": "goethe-003",
+    "text": "As soon as you trust yourself, you will know how to live.",
+    "author": "Johann Wolfgang von Goethe",
+    "year": 1808,
+    "tags": ["literature", "self-trust"]
+  },
+  {
+    "id": "rilke-001",
+    "text": "Be patient toward all that is unsolved in your heart and try to love the questions themselves.",
+    "author": "Rainer Maria Rilke",
+    "year": 1903,
+    "tags": ["literature", "patience"]
+  },
+  {
+    "id": "rilke-002",
+    "text": "Live the questions now. Perhaps you will then gradually, without noticing it, live along some distant day into the answer.",
+    "author": "Rainer Maria Rilke",
+    "year": 1903,
+    "tags": ["literature", "questions"]
+  },
+  {
+    "id": "rilke-003",
+    "text": "Let everything happen to you: beauty and terror. Just keep going. No feeling is final.",
+    "author": "Rainer Maria Rilke",
+    "year": 1905,
+    "tags": ["poetry", "resilience"]
+  },
+  {
+    "id": "rilke-004",
+    "text": "Perhaps all the dragons in our lives are princesses who are only waiting to see us act, just once, with beauty and courage.",
+    "author": "Rainer Maria Rilke",
+    "year": 1904,
+    "tags": ["literature", "courage"]
+  },
+  {
+    "id": "tolkien-001",
+    "text": "All we have to decide is what to do with the time that is given us.",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "tags": ["literature", "time"]
+  },
+  {
+    "id": "tolkien-002",
+    "text": "Not all those who wander are lost.",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "tags": ["literature", "wandering"]
+  },
+  {
+    "id": "tolkien-003",
+    "text": "It's a dangerous business, Frodo, going out your door.",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "tags": ["literature", "adventure"]
+  },
+  {
+    "id": "tolkien-004",
+    "text": "Even the smallest person can change the course of the future.",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "tags": ["literature", "courage"]
+  },
+  {
+    "id": "tolkien-005",
+    "text": "Do not be too eager to deal out death in judgement. For even the very wise cannot see all ends.",
+    "author": "J. R. R. Tolkien",
+    "year": 1954,
+    "tags": ["literature", "mercy"]
+  },
+  {
+    "id": "austen-001",
+    "text": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "year": 1815,
+    "tags": ["literature", "kindness"]
+  },
+  {
+    "id": "austen-002",
+    "text": "I declare after all there is no enjoyment like reading!",
+    "author": "Jane Austen",
+    "year": 1813,
+    "tags": ["literature", "reading"]
+  },
+  {
+    "id": "austen-003",
+    "text": "We have all a better guide in ourselves, if we would attend to it, than any other person can be.",
+    "author": "Jane Austen",
+    "year": 1814,
+    "tags": ["literature", "conscience"]
+  },
+  {
+    "id": "george-eliot-001",
+    "text": "What do we live for, if it is not to make life less difficult to each other?",
+    "author": "George Eliot",
+    "year": 1871,
+    "tags": ["literature", "kindness"]
+  },
+  {
+    "id": "george-eliot-002",
+    "text": "The growing good of the world is partly dependent on unhistoric acts.",
+    "author": "George Eliot",
+    "year": 1871,
+    "tags": ["literature", "goodness"]
+  },
+  {
+    "id": "dante-001",
+    "text": "The love that moves the sun and the other stars.",
+    "author": "Dante Alighieri",
+    "year": 1320,
+    "tags": ["poetry", "love"]
+  },
+  {
+    "id": "milton-001",
+    "text": "The mind is its own place, and in itself can make a Heaven of Hell, a Hell of Heaven.",
+    "author": "John Milton",
+    "year": 1667,
+    "tags": ["poetry", "perception"]
+  },
+  {
+    "id": "milton-002",
+    "text": "They also serve who only stand and wait.",
+    "author": "John Milton",
+    "year": 1655,
+    "tags": ["poetry", "patience"]
+  },
+  {
+    "id": "dickens-001",
+    "text": "No one is useless in this world who lightens the burdens of another.",
+    "author": "Charles Dickens",
+    "year": 1865,
+    "tags": ["literature", "kindness"]
+  },
+  {
+    "id": "dickens-002",
+    "text": "Reflect upon your present blessings, of which every man has many; not on your past misfortunes, of which all men have some.",
+    "author": "Charles Dickens",
+    "year": 1836,
+    "tags": ["literature", "gratitude"]
+  },
+  {
+    "id": "wilde-001",
+    "text": "We are all in the gutter, but some of us are looking at the stars.",
+    "author": "Oscar Wilde",
+    "year": 1892,
+    "tags": ["literature", "hope"]
+  },
+  {
+    "id": "wilde-002",
+    "text": "To live is the rarest thing in the world. Most people exist, that is all.",
+    "author": "Oscar Wilde",
+    "year": 1891,
+    "tags": ["literature", "life"]
+  },
+  {
+    "id": "wilde-003",
+    "text": "Experience is the name everyone gives to their mistakes.",
+    "author": "Oscar Wilde",
+    "year": 1892,
+    "tags": ["literature", "mistakes"]
+  },
+  {
+    "id": "wilde-004",
+    "text": "Life is far too important a thing ever to talk seriously about it.",
+    "author": "Oscar Wilde",
+    "year": 1892,
+    "tags": ["literature", "lightness"]
+  },
+  {
+    "id": "twain-001",
+    "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+    "author": "Mark Twain",
+    "year": 1894,
+    "tags": ["literature", "courage"]
+  },
+  {
+    "id": "twain-002",
+    "text": "Always do right. This will gratify some people and astonish the rest.",
+    "author": "Mark Twain",
+    "year": 1901,
+    "tags": ["literature", "integrity"]
+  },
+  {
+    "id": "saint-exupery-001",
+    "text": "It is only with the heart that one can see rightly; what is essential is invisible to the eye.",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943,
+    "tags": ["literature", "heart"]
+  },
+  {
+    "id": "saint-exupery-002",
+    "text": "It is the time you have wasted for your rose that makes your rose so important.",
+    "author": "Antoine de Saint-Exupéry",
+    "year": 1943,
+    "tags": ["literature", "love"]
+  },
+  {
+    "id": "woolf-001",
+    "text": "No need to hurry. No need to sparkle. No need to be anybody but oneself.",
+    "author": "Virginia Woolf",
+    "year": 1929,
+    "tags": ["literature", "self"]
+  },
+  {
+    "id": "hemingway-001",
+    "text": "The world breaks every one and afterward many are strong at the broken places.",
+    "author": "Ernest Hemingway",
+    "year": 1929,
+    "tags": ["literature", "resilience"]
+  },
+  {
+    "id": "camus-001",
+    "text": "In the depths of winter, I finally learned that within me there lay an invincible summer.",
+    "author": "Albert Camus",
+    "year": 1952,
+    "tags": ["literature", "resilience"]
+  },
+  {
+    "id": "camus-002",
+    "text": "One must imagine Sisyphus happy.",
+    "author": "Albert Camus",
+    "year": 1942,
+    "tags": ["literature", "meaning"]
+  },
+  {
+    "id": "camus-003",
+    "text": "Real generosity toward the future lies in giving all to the present.",
+    "author": "Albert Camus",
+    "year": 1951,
+    "tags": ["literature", "present"]
+  },
+  {
+    "id": "camus-004",
+    "text": "Don't wait for the last judgment. It takes place every day.",
+    "author": "Albert Camus",
+    "year": 1956,
+    "tags": ["literature", "judgment"]
+  },
+  {
+    "id": "kafka-001",
+    "text": "A book must be the axe for the frozen sea within us.",
+    "author": "Franz Kafka",
+    "year": 1904,
+    "tags": ["literature", "reading"]
+  },
+  {
+    "id": "samuel-johnson-001",
+    "text": "The true art of memory is the art of attention.",
+    "author": "Samuel Johnson",
+    "year": 1759,
+    "tags": ["literature", "attention"]
+  },
+  {
+    "id": "pope-001",
+    "text": "To err is human, to forgive divine.",
+    "author": "Alexander Pope",
+    "year": 1711,
+    "tags": ["poetry", "forgiveness"]
+  },
+  {
+    "id": "pope-002",
+    "text": "Hope springs eternal in the human breast.",
+    "author": "Alexander Pope",
+    "year": 1733,
+    "tags": ["poetry", "hope"]
+  },
+  {
+    "id": "donne-001",
+    "text": "No man is an island, entire of itself.",
+    "author": "John Donne",
+    "year": 1624,
+    "tags": ["poetry", "community"]
+  },
+  {
+    "id": "keats-001",
+    "text": "A thing of beauty is a joy for ever.",
+    "author": "John Keats",
+    "year": 1818,
+    "tags": ["poetry", "beauty"]
+  },
+  {
+    "id": "ts-eliot-001",
+    "text": "We shall not cease from exploration, and the end of all our exploring will be to arrive where we started and know the place for the first time.",
+    "author": "T. S. Eliot",
+    "year": 1942,
+    "tags": ["poetry", "exploration"]
+  },
+  {
+    "id": "ts-eliot-002",
+    "text": "For last year's words belong to last year's language and next year's words await another voice.",
+    "author": "T. S. Eliot",
+    "year": 1942,
+    "tags": ["poetry", "renewal"]
+  },
+  {
+    "id": "anne-frank-001",
+    "text": "How wonderful it is that nobody need wait a single moment before starting to improve the world.",
+    "author": "Anne Frank",
+    "year": 1944,
+    "tags": ["literature", "hope"]
+  },
+  {
+    "id": "anne-frank-002",
+    "text": "In spite of everything I still believe that people are really good at heart.",
+    "author": "Anne Frank",
+    "year": 1944,
+    "tags": ["literature", "goodness"]
+  },
+  {
+    "id": "helen-keller-001",
+    "text": "Life is either a daring adventure or nothing.",
+    "author": "Helen Keller",
+    "year": 1940,
+    "tags": ["literature", "adventure"]
+  },
+  {
+    "id": "lewis-carroll-001",
+    "text": "Why, sometimes I've believed as many as six impossible things before breakfast.",
+    "author": "Lewis Carroll",
+    "year": 1871,
+    "tags": ["literature", "imagination"]
+  },
+  {
+    "id": "stevenson-001",
+    "text": "To travel hopefully is a better thing than to arrive.",
+    "author": "Robert Louis Stevenson",
+    "year": 1881,
+    "tags": ["literature", "journey"]
+  },
+  {
+    "id": "charlotte-bronte-001",
+    "text": "I am no bird; and no net ensnares me: I am a free human being with an independent will.",
+    "author": "Charlotte Brontë",
+    "year": 1847,
+    "tags": ["literature", "freedom"]
+  },
+  {
+    "id": "wordsworth-001",
+    "text": "The world is too much with us.",
+    "author": "William Wordsworth",
+    "year": 1807,
+    "tags": ["poetry", "nature"]
+  },
+  {
+    "id": "blake-001",
+    "text": "To see a World in a Grain of Sand, and a Heaven in a Wild Flower.",
+    "author": "William Blake",
+    "year": 1803,
+    "tags": ["poetry", "wonder"]
+  },
+  {
+    "id": "longfellow-001",
+    "text": "Into each life some rain must fall.",
+    "author": "Henry Wadsworth Longfellow",
+    "year": 1842,
+    "tags": ["poetry", "adversity"]
+  },
+  {
+    "id": "tennyson-001",
+    "text": "'Tis better to have loved and lost than never to have loved at all.",
+    "author": "Alfred Tennyson",
+    "year": 1850,
+    "tags": ["poetry", "love"]
+  },
+  {
+    "id": "tennyson-002",
+    "text": "To strive, to seek, to find, and not to yield.",
+    "author": "Alfred Tennyson",
+    "year": 1842,
+    "tags": ["poetry", "perseverance"]
+  },
+  {
+    "id": "browning-001",
+    "text": "Ah, but a man's reach should exceed his grasp, or what's a heaven for?",
+    "author": "Robert Browning",
+    "year": 1855,
+    "tags": ["poetry", "ambition"]
+  },
+  {
+    "id": "muir-001",
+    "text": "In every walk with nature one receives far more than he seeks.",
+    "author": "John Muir",
+    "year": 1918,
+    "tags": ["nature", "wonder"]
+  },
+  {
+    "id": "rachel-carson-001",
+    "text": "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.",
+    "author": "Rachel Carson",
+    "year": 1965,
+    "tags": ["nature", "strength"]
   }
 ]

@@ -104,7 +104,7 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 ## Current state
 
-- As of 2026-12-31: plan Tasks 1 to 10 (app, offline support and icons) are done. `npm run check` passes with 129 tests. Next: Task 11 (deploy workflow and publishing guide), not started.
+- As of 2026-12-31: plan Tasks 1 to 12 are done. The app icon is the quotation mark (`docs/specs/2026-12-31-app-icon-design.md`). The app is live at `https://gibs-11.github.io/daily-quote/`, deployed only by running the workflow by hand (`docs/publishing.md`). Task 12 is done: 367 quotes. All plan tasks are complete.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
 Open issues (remove each once fixed):

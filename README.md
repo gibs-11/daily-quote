@@ -49,3 +49,4 @@ ESLint enforces these boundaries.
 - [Design spec](docs/specs/2026-12-28-daily-quote-design.md)
 - [Visual mockup](docs/specs/2026-12-28-daily-quote-mockup.html)
 - [Implementation plan](docs/plans/2026-12-28-daily-quote.md)
+- [Publishing](docs/publishing.md): deploying to GitHub Pages and installing on the iPhone

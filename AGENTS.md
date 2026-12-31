@@ -17,11 +17,12 @@ Caveman applies to chat only. Write code, comments, docs, commits and pull reque
 
 ## Documents
 
-- [Design spec](docs/specs/2026-12-28-daily-quote-design.md): approved. The source of truth for behavior and design.
-- [Implementation plan](docs/plans/2026-12-28-daily-quote.md): tasks, interfaces and test cases.
-- [Visual mockup](docs/specs/2026-12-28-daily-quote-mockup.html): the screens.
+- [Design spec](docs/specs/design.md): the source of truth for behavior and design, as built.
+- [Mockup](docs/specs/mockup.html): the screens.
+- [System diagram](docs/architecture.puml): PlantUML.
+- [Publishing](docs/publishing.md): deploying and installing on the iPhone.
 
-Read only the section for the current task. Do not rewrite or reformat these documents unless asked.
+When behavior or design changes, update the spec in the same commit. Read only the sections you need. Do not rewrite or reformat these documents unless asked.
 
 ## Code style
 
@@ -104,9 +105,9 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 ## Current state
 
-- As of 2026-12-31: plan Tasks 1 to 12 are done. The app icon is the quotation mark (`docs/specs/2026-12-31-app-icon-design.md`). The app is live at `https://gibs-11.github.io/daily-quote/`, deployed only by running the workflow by hand (`docs/publishing.md`). Task 12 is done: 367 quotes. All plan tasks are complete.
+- As of 2026-12-31: the MVP is complete (all 12 plan tasks; the finished plan was removed from `docs/`, and Git history keeps it). The app icon is the quotation mark. The app is live at `https://gibs-11.github.io/daily-quote/`, deployed only by running the workflow by hand (`docs/publishing.md`). The collection has 367 quotes.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
 Open issues (remove each once fixed):
 
-- `docs/.DS_Store` is tracked by Git, although `.gitignore` lists `.DS_Store`.
+- None.

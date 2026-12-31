@@ -3,7 +3,7 @@
 A small offline Progressive Web App for iPhone that shows one quote a day. You can mark it as
 read and keep the ones that resonate. All activity stays on the device.
 
-> **Status:** MVP under construction.
+> **Status:** MVP complete and live at <https://gibs-11.github.io/daily-quote/>.
 
 ## Requirements
 
@@ -46,7 +46,7 @@ ESLint enforces these boundaries.
 
 ## Documents
 
-- [Design spec](docs/specs/2026-12-28-daily-quote-design.md)
-- [Visual mockup](docs/specs/2026-12-28-daily-quote-mockup.html)
-- [Implementation plan](docs/plans/2026-12-28-daily-quote.md)
+- [Design spec](docs/specs/design.md)
+- [Mockup](docs/specs/mockup.html): the screens
+- [System diagram](docs/architecture.puml): PlantUML
 - [Publishing](docs/publishing.md): deploying to GitHub Pages and installing on the iPhone

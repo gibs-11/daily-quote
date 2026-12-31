@@ -1,0 +1,76 @@
+@startuml architecture
+title Daily Quote - system overview
+
+skinparam shadowing false
+skinparam defaultFontName Helvetica
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+skinparam ArrowColor #4A525B
+skinparam package {
+  BorderColor #8A929B
+}
+
+actor Guilherme as user
+
+node "GitHub" as github {
+  component "Repository\n(gibs-11/daily-quote, main)" as repo
+  component "Deploy workflow\n(GitHub Actions, run by hand)\nlint · typecheck · test · build" as workflow
+  component "GitHub Pages\n(gibs-11.github.io/daily-quote)" as pages
+}
+
+node "iPhone · Home Screen app (offline)" as iphone {
+  component "Service worker\n(precached app + quotes)" as sw
+
+  component "main.tsx\n(composition root)" as main
+
+  package "ui (React)" as ui {
+    component "Today · Favorites · Favorite details" as screens
+  }
+
+  package "application" as application {
+    component "AppServices\n(use cases)" as services
+    component "Ports (interfaces)\nQuoteCatalog · Clock · RandomSource\nDailyPick-, Acknowledgement-,\nFavoriteRepository" as ports
+  }
+
+  package "domain" as domain {
+    component "Quotes · records · local dates\nselection · display formatting" as rules
+  }
+
+  package "infrastructure" as infrastructure {
+    component "Dexie repositories" as repos
+    component "Quote catalog" as catalog
+    component "System clock and random" as system
+  }
+
+  file "quotes.json\n(367 quotes, bundled)" as quotes
+  database "IndexedDB 'daily-quote'\ndailyPicks · acknowledgements · favorites" as idb
+}
+
+user --> repo : push
+user --> workflow : Run workflow
+repo --> workflow : source
+workflow --> pages : deploy dist/
+pages ..> sw : install and updates\n(next launch)
+user --> screens : read · mark as read · favorite
+
+main ..> services : creates with adapters
+main ..> screens : provides AppServices
+
+screens --> services : calls
+services --> ports : uses
+infrastructure ..|> ports : implements
+application --> domain : uses rules and types
+
+catalog --> quotes : reads
+repos --> idb : reads and writes
+
+application -[hidden]right- infrastructure
+
+note bottom of domain
+  Layer rule, enforced by ESLint:
+  domain depends on nothing; application only on domain;
+  ui and infrastructure on application and domain.
+  Only main.tsx sees every layer.
+end note
+
+@enduml

@@ -113,9 +113,8 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 Planned work, in order (decided on 2027-01-01; sync is not built yet):
 
-1. **Favorite only after reading.** The star appears only once today's quote is marked as read today. Before that it is hidden but keeps its space, then fades in. The application layer enforces the rule. Existing favorites stay.
-2. **Sync designs.** Variants of a quiet `Sync` link at the bottom of Favorites and of the Sync screen (Unlinked, Linked, errors), for the user to choose.
-3. **Sync plan and implementation**, following [ADR 0001](docs/adr/0001-opt-in-sync-key-instead-of-login.md), [ADR 0002](docs/adr/0002-sync-an-outbox-of-user-actions.md) and [ADR 0003](docs/adr/0003-sync-server-on-cloudflare-workers-and-d1.md). Update the spec as each part is built.
+1. **Sync designs.** Variants of a quiet `Sync` link at the bottom of Favorites and of the Sync screen (Unlinked, Linked, errors), for the user to choose.
+2. **Sync plan and implementation**, following [ADR 0001](docs/adr/0001-opt-in-sync-key-instead-of-login.md), [ADR 0002](docs/adr/0002-sync-an-outbox-of-user-actions.md) and [ADR 0003](docs/adr/0003-sync-server-on-cloudflare-workers-and-d1.md). Update the spec as each part is built.
 
 Open issues (remove each once fixed):
 

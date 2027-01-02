@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useNavigate } from 'react-router';
 
 import { formatDisplayDate } from '../../domain/localDate';
@@ -12,6 +13,8 @@ const WAITING_QUOTE =
 export function TodayScreen() {
   const { view, error, acknowledge, toggleFavorite } = useToday();
   const navigate = useNavigate();
+  // The star fades in only when it appears because of a tap, not whenever the screen opens.
+  const [starFadesIn, setStarFadesIn] = useState(false);
 
   if (!view) {
     return (
@@ -40,15 +43,19 @@ export function TodayScreen() {
       </header>
 
       <QuoteBlock quote={view.quote} readBefore={view.previouslyReadOn}>
-        <button
-          type="button"
-          className="icon-button star-button"
-          aria-label={view.isFavorite ? 'Remove from favorites' : 'Add to favorites'}
-          aria-pressed={view.isFavorite}
-          onClick={() => void toggleFavorite()}
-        >
-          <StarIcon filled={view.isFavorite} />
-        </button>
+        {view.isReadToday ? (
+          <button
+            type="button"
+            className={`icon-button star-button${starFadesIn ? ' fade-in' : ''}`}
+            aria-label={view.isFavorite ? 'Remove from favorites' : 'Add to favorites'}
+            aria-pressed={view.isFavorite}
+            onClick={() => void toggleFavorite()}
+          >
+            <StarIcon filled={view.isFavorite} />
+          </button>
+        ) : (
+          <span className="star-slot" aria-hidden="true" />
+        )}
       </QuoteBlock>
 
       <footer className="read-action">
@@ -56,7 +63,10 @@ export function TodayScreen() {
           type="button"
           className="read-button"
           disabled={view.isReadToday}
-          onClick={() => void acknowledge()}
+          onClick={() => {
+            setStarFadesIn(true);
+            void acknowledge();
+          }}
         >
           <span className="ring">
             <CheckIcon />

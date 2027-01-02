@@ -7,18 +7,6 @@ export interface FavoriteEntry {
   favoritedAt: number;
 }
 
-/** Returns whether the quote is a favorite afterwards. Unknown quotes are ignored. */
-export async function toggleFavorite(deps: AppDeps, quoteId: QuoteId): Promise<boolean> {
-  if (!deps.catalog.byId(quoteId)) return false;
-
-  if (await deps.favorites.find(quoteId)) {
-    await deps.favorites.remove(quoteId);
-    return false;
-  }
-  await deps.favorites.put({ quoteId, favoritedAt: deps.clock.now().getTime() });
-  return true;
-}
-
 export function removeFavorite(deps: AppDeps, quoteId: QuoteId): Promise<void> {
   return deps.favorites.remove(quoteId);
 }

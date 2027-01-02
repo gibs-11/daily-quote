@@ -40,8 +40,20 @@ describe('Today screen', () => {
     expect(await findButton('Read today')).toBeDisabled();
   });
 
+  it('shows the star only once the quote is marked as read', async () => {
+    const { user } = renderApp();
+    await findButton('Mark as read');
+
+    expect(screen.queryByRole('button', { name: 'Add to favorites' })).not.toBeInTheDocument();
+
+    await user.click(button('Mark as read'));
+
+    expect(await findButton('Add to favorites')).toHaveAttribute('aria-pressed', 'false');
+  });
+
   it('adds and removes the favorite with the star', async () => {
     const { user } = renderApp();
+    await user.click(await findButton('Mark as read'));
 
     await user.click(await findButton('Add to favorites'));
     expect(await findButton('Remove from favorites')).toHaveAttribute('aria-pressed', 'true');

@@ -1,13 +1,10 @@
-import {
-  getFavorite,
-  listFavorites,
-  removeFavorite,
-  toggleFavorite,
-} from '../../src/application/favorites';
+import { getFavorite, listFavorites, removeFavorite } from '../../src/application/favorites';
 import type { AppDeps } from '../../src/application/ports';
-import { acknowledgeToday } from '../../src/application/today';
+import { acknowledgeToday, toggleTodayFavorite } from '../../src/application/today';
 import { asLocalDate } from '../../src/domain/localDate';
 import { FakeClock, makeDeps } from '../support/fakes';
+
+const TODAY = asLocalDate('2026-12-28');
 
 const listedIds = async (deps: AppDeps) =>
   (await listFavorites(deps)).map((entry) => entry.quote.id);
@@ -17,27 +14,71 @@ function setUp() {
   const deps = makeDeps({ clock });
 
   async function favoriteAt(minute: number, quoteId: string) {
-    clock.set(new Date(2026, 11, 28, 9, minute));
-    await toggleFavorite(deps, quoteId);
+    await deps.favorites.put({ quoteId, favoritedAt: new Date(2026, 11, 28, 9, minute).getTime() });
   }
 
-  return { deps, favoriteAt };
+  return { clock, deps, favoriteAt };
 }
 
-describe('toggleFavorite', () => {
-  it('adds the favorite, then removes it', async () => {
+describe('toggleTodayFavorite', () => {
+  it('adds today’s quote once it is read, then removes it', async () => {
     const { deps } = setUp();
+    await acknowledgeToday(deps, TODAY);
 
-    expect(await toggleFavorite(deps, 'seneca-001')).toBe(true);
-    expect(await toggleFavorite(deps, 'seneca-001')).toBe(false);
+    expect((await toggleTodayFavorite(deps, TODAY)).isFavorite).toBe(true);
+    expect(await listedIds(deps)).toEqual(['seneca-001']);
+
+    expect((await toggleTodayFavorite(deps, TODAY)).isFavorite).toBe(false);
     expect(await listedIds(deps)).toEqual([]);
   });
 
-  it('writes nothing for an unknown quote', async () => {
+  it('stores nothing before today’s quote is marked as read', async () => {
     const { deps } = setUp();
 
-    expect(await toggleFavorite(deps, 'missing-001')).toBe(false);
-    expect(await deps.favorites.find('missing-001')).toBeUndefined();
+    expect((await toggleTodayFavorite(deps, TODAY)).isFavorite).toBe(false);
+    expect(await listedIds(deps)).toEqual([]);
+  });
+
+  it('does not count a read on an earlier day', async () => {
+    const { deps } = setUp();
+    for (const quote of deps.catalog.all()) {
+      await deps.acknowledgements.addIfAbsent({
+        quoteId: quote.id,
+        date: asLocalDate('2026-03-14'),
+        acknowledgedAt: 0,
+      });
+    }
+
+    const view = await toggleTodayFavorite(deps, TODAY);
+
+    expect(view.previouslyReadOn).toBe(asLocalDate('2026-03-14'));
+    expect(view.isFavorite).toBe(false);
+    expect(await listedIds(deps)).toEqual([]);
+  });
+
+  it('stores nothing once the day shown is over', async () => {
+    const { clock, deps } = setUp();
+    clock.set(new Date(2026, 11, 28, 23, 59));
+    await acknowledgeToday(deps, TODAY);
+
+    clock.set(new Date(2026, 11, 29, 0, 0, 1));
+    const view = await toggleTodayFavorite(deps, TODAY);
+
+    expect(view.date).toBe(asLocalDate('2026-12-29'));
+    expect(await listedIds(deps)).toEqual([]);
+  });
+
+  it('moves the quote to the top when it is favorited again', async () => {
+    const { clock, deps, favoriteAt } = setUp();
+    await acknowledgeToday(deps, TODAY);
+    await toggleTodayFavorite(deps, TODAY);
+    await favoriteAt(1, 'lao-tzu-001');
+
+    clock.set(new Date(2026, 11, 28, 9, 5));
+    await toggleTodayFavorite(deps, TODAY); // removes it
+    await toggleTodayFavorite(deps, TODAY); // adds it again
+
+    expect(await listedIds(deps)).toEqual(['seneca-001', 'lao-tzu-001']);
   });
 });
 
@@ -48,16 +89,6 @@ describe('listFavorites', () => {
     await favoriteAt(2, 'lao-tzu-001');
 
     expect(await listedIds(deps)).toEqual(['lao-tzu-001', 'seneca-001']);
-  });
-
-  it('moves a quote to the top when it is favorited again', async () => {
-    const { deps, favoriteAt } = setUp();
-    await favoriteAt(1, 'seneca-001');
-    await favoriteAt(2, 'lao-tzu-001');
-    await favoriteAt(3, 'seneca-001'); // removes it
-    await favoriteAt(4, 'seneca-001'); // adds it again
-
-    expect(await listedIds(deps)).toEqual(['seneca-001', 'lao-tzu-001']);
   });
 
   it('hides a favorite whose quote no longer exists, but keeps the record', async () => {
@@ -90,15 +121,14 @@ describe('getFavorite', () => {
 
 describe('removeFavorite', () => {
   it('leaves picks and acknowledgements alone', async () => {
-    const { deps, favoriteAt } = setUp();
-    const today = asLocalDate('2026-12-28');
-    await acknowledgeToday(deps, today);
-    await favoriteAt(1, 'seneca-001');
+    const { deps } = setUp();
+    await acknowledgeToday(deps, TODAY);
+    await toggleTodayFavorite(deps, TODAY);
 
     await removeFavorite(deps, 'seneca-001');
 
     expect(await listedIds(deps)).toEqual([]);
-    expect((await deps.dailyPicks.findByDate(today))?.quoteId).toBe('seneca-001');
+    expect((await deps.dailyPicks.findByDate(TODAY))?.quoteId).toBe('seneca-001');
     expect(await deps.acknowledgements.findByQuote('seneca-001')).toHaveLength(1);
   });
 });

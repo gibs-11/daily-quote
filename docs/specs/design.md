@@ -78,7 +78,7 @@ When today's quote was marked as read on an **earlier date**, Today shows `READ 
 
 ### 3.5 Favorites
 
-- **Today:** a small star below the attribution toggles today's quote as a favorite (outlined = not a favorite, filled sage = favorite). The **Cascade** icon in the header opens the Favorites list.
+- **Today:** once today's quote is **marked as read today**, a small star appears below the attribution and toggles it as a favorite (outlined = not a favorite, filled sage = favorite). Before that the star is hidden but keeps its space, so nothing moves when it appears. It fades in right after **Mark as read**, and is simply there when Today is opened later. A quote only "read before" on an earlier date doesn't count. The **Cascade** icon in the header opens the Favorites list.
 - **Favorites list:**
   - Newest favorite first. Favoriting a quote again moves it to the top.
   - Header: `‹ Today`, the title `Favorites` and the count.
@@ -190,7 +190,7 @@ Timestamps are epoch milliseconds.
 | ----------------------------- | ------------------------------------------------------------------------ |
 | `getTodayQuote()`             | §3.2 and §3.3. Returns the quote, date, read and favorite state, and "read before". |
 | `acknowledgeToday(shownDate)` | §3.4.                                                                    |
-| `toggleFavorite(id)`          | Adds or removes a favorite. Returns the new state.                      |
+| `toggleTodayFavorite(shownDate)` | §3.5. Adds or removes today's quote as a favorite once it is read today. Like §3.4, stores nothing if the shown date is over. |
 | `removeFavorite(id)`          | Used by swipe to remove.                                                 |
 | `listFavorites()`             | Newest first, hiding unknown quotes.                                     |
 | `getFavorite(id)`             | The favorite with its quote, or `null`.                                  |

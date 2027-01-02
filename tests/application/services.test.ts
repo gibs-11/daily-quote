@@ -16,7 +16,7 @@ describe('createAppServices', () => {
     const { date, quote } = await services.getTodayQuote();
 
     expect((await services.acknowledgeToday(date)).isReadToday).toBe(true);
-    expect(await services.toggleFavorite(quote.id)).toBe(true);
+    expect((await services.toggleTodayFavorite(date)).isFavorite).toBe(true);
     expect((await services.getFavorite(quote.id))?.quote).toEqual(quote);
     expect(await services.listFavorites()).toHaveLength(1);
     await services.removeFavorite(quote.id);

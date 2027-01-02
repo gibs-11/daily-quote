@@ -164,8 +164,25 @@ blockquote {
   color: var(--muted);
 }
 
+.star-button.fade-in {
+  animation: fade-in 400ms ease-out;
+}
+
 .star-button[aria-pressed='true'] {
   color: var(--accent);
+}
+
+/* Holds the star's place until the quote is marked as read, so nothing moves when it appears. */
+.star-slot {
+  display: block;
+  height: 44px;
+  margin-top: 5px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
 }
 
 .read-action {
@@ -365,5 +382,9 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .swipe-content {
     transition: none;
+  }
+
+  .star-button.fade-in {
+    animation: none;
   }
 }

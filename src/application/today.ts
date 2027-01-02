@@ -42,6 +42,22 @@ export async function acknowledgeToday(deps: AppDeps, shownDate: LocalDate): Pro
   return getTodayQuote(deps);
 }
 
+/**
+ * Adds or removes today's quote as a favorite, once it is marked as read today. `shownDate` is the
+ * date on screen. Nothing is stored if that day is over.
+ */
+export async function toggleTodayFavorite(deps: AppDeps, shownDate: LocalDate): Promise<TodayView> {
+  const view = await getTodayQuote(deps);
+  if (view.date !== shownDate || !view.isReadToday) return view;
+
+  if (view.isFavorite) {
+    await deps.favorites.remove(view.quote.id);
+  } else {
+    await deps.favorites.put({ quoteId: view.quote.id, favoritedAt: deps.clock.now().getTime() });
+  }
+  return getTodayQuote(deps);
+}
+
 /** Returns the quote already picked for the day, or picks one and stores it. */
 async function quoteFor(deps: AppDeps, date: LocalDate): Promise<Quote> {
   const stored = await deps.dailyPicks.findByDate(date);

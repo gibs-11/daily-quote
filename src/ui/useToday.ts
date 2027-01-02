@@ -51,7 +51,7 @@ export function useToday() {
 
   async function toggleFavorite() {
     if (!view) return;
-    await show(services.toggleFavorite(view.quote.id).then(() => services.getTodayQuote()));
+    await show(services.toggleTodayFavorite(view.date));
   }
 
   return { view, error, acknowledge, toggleFavorite };

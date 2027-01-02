@@ -50,3 +50,5 @@ ESLint enforces these boundaries.
 - [Mockup](docs/specs/mockup.html): the screens
 - [System diagram](docs/architecture.puml): PlantUML
 - [Publishing](docs/publishing.md): deploying to GitHub Pages and installing on the iPhone
+- [Glossary](CONTEXT.md): the domain language
+- [Decisions](docs/adr/): architecture decision records

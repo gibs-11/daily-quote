@@ -21,6 +21,8 @@ Caveman applies to chat only. Write code, comments, docs, commits and pull reque
 - [Mockup](docs/specs/mockup.html): the screens.
 - [System diagram](docs/architecture.puml): PlantUML.
 - [Publishing](docs/publishing.md): deploying and installing on the iPhone.
+- [Glossary](CONTEXT.md): the domain language. Use its terms in code, docs and chat.
+- [Decisions](docs/adr/): architecture decision records. Read the relevant ones before changing sync.
 
 When behavior or design changes, update the spec in the same commit. Read only the sections you need. Do not rewrite or reformat these documents unless asked.
 
@@ -48,10 +50,11 @@ When behavior or design changes, update the spec in the same commit. Read only t
 ## Rules that must not break
 
 - A day is the **local** calendar date (`YYYY-MM-DD`), never UTC. Do not parse such a string with `new Date(string)`.
-- Today's quote does not change during the day, including after a reload or an update.
+- Today's quote does not change during the day, including after a reload or an update. The only exceptions, once sync exists, are when the app links and when another Linked app picked first (ADR 0002).
 - A deployed update never loses user data. Schema changes use Dexie versioned migrations.
 - Quote IDs are permanent: never change or reuse one.
-- The app makes no network requests at runtime and uses system fonts only.
+- The app never needs the network. Only a Linked app makes requests, only to the Sync server, and the UI never waits for them. System fonts only.
+- A sync never removes Owner data because of missing local data. Only explicit user actions, recorded while Linked, can remove.
 
 ## Token budget
 
@@ -79,13 +82,13 @@ Keep sessions cheap.
 | Runtime  | Node 24 LTS (`.nvmrc`), npm                              |
 | Language | TypeScript `~6.0` (typescript-eslint does not support 7) |
 | UI       | React 19, Vite 8, React Router 8 with hash routing       |
-| Storage  | Dexie 4 (IndexedDB), on device only                      |
+| Storage  | Dexie 4 (IndexedDB), on the device                       |
 | PWA      | `vite-plugin-pwa` (Workbox)                              |
 | Tests    | Vitest, React Testing Library, `fake-indexeddb`          |
 | Hosting  | GitHub Pages, deployed by GitHub Actions                 |
 | Target   | iPhone 16e, installed on the Home Screen                 |
 
-- No backend, no accounts, no sync.
+- Sync server: Cloudflare Workers + D1. No accounts: an optional Sync key identifies the Owner.
 - No new dependencies beyond the plan unless the user approves.
 - UI text in English, dark theme only.
 
@@ -107,6 +110,12 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 
 - As of 2026-12-31: the MVP is complete (all 12 plan tasks; the finished plan was removed from `docs/`, and Git history keeps it). The app icon is the quotation mark. The app is live at `https://gibs-11.github.io/daily-quote/`, deployed only by running the workflow by hand (`docs/publishing.md`). The collection has 367 quotes.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
+
+Planned work, in order (decided on 2027-01-01; sync is not built yet):
+
+1. **Favorite only after reading.** The star appears only once today's quote is marked as read today. Before that it is hidden but keeps its space, then fades in. The application layer enforces the rule. Existing favorites stay.
+2. **Sync designs.** Variants of a quiet `Sync` link at the bottom of Favorites and of the Sync screen (Unlinked, Linked, errors), for the user to choose.
+3. **Sync plan and implementation**, following [ADR 0001](docs/adr/0001-opt-in-sync-key-instead-of-login.md), [ADR 0002](docs/adr/0002-sync-an-outbox-of-user-actions.md) and [ADR 0003](docs/adr/0003-sync-server-on-cloudflare-workers-and-d1.md). Update the spec as each part is built.
 
 Open issues (remove each once fixed):
 

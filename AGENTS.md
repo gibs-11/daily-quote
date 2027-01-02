@@ -111,10 +111,9 @@ Run `npm run check` before presenting a task for review. Always run tests throug
 - As of 2026-12-31: the MVP is complete (all 12 plan tasks; the finished plan was removed from `docs/`, and Git history keeps it). The app icon is the quotation mark. The app is live at `https://gibs-11.github.io/daily-quote/`, deployed only by running the workflow by hand (`docs/publishing.md`). The collection has 367 quotes.
 - Remote `origin` is `github.com/gibs-11/daily-quote`.
 
-Planned work, in order (decided on 2027-01-01; sync is not built yet):
+Planned work (decided on 2027-01-01; sync is not built yet):
 
-1. **Sync designs.** Variants of a quiet `Sync` link at the bottom of Favorites and of the Sync screen (Unlinked, Linked, errors), for the user to choose.
-2. **Sync plan and implementation**, following [ADR 0001](docs/adr/0001-opt-in-sync-key-instead-of-login.md), [ADR 0002](docs/adr/0002-sync-an-outbox-of-user-actions.md) and [ADR 0003](docs/adr/0003-sync-server-on-cloudflare-workers-and-d1.md). Update the spec as each part is built.
+1. **Sync plan and implementation**, following [ADR 0001](docs/adr/0001-opt-in-sync-key-instead-of-login.md), [ADR 0002](docs/adr/0002-sync-an-outbox-of-user-actions.md) and [ADR 0003](docs/adr/0003-sync-server-on-cloudflare-workers-and-d1.md), and the "Sync (planned)" screens in the mockup: a status line pinned to the bottom of Favorites opens a sheet in the editorial style, with a plain-text key field. Update the spec as each part is built.
 
 Open issues (remove each once fixed):
 
